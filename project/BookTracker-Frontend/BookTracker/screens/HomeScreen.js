@@ -28,7 +28,7 @@ export default function HomeScreen({ navigation }) {
             keyExtractor={(item) => item._id}
             renderItem={({item}) => (
                 <TouchableOpacity
-                
+                className
                 >
 
             )}
