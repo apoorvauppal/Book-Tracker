@@ -10,8 +10,10 @@ export default function HomeScreen({ navigation }) {
             const data = await res.json();
             setBooks(data);
         } catch (err) {
-            console.log()
+            console.log('Failed to fetch books', err);
         }
     }
+
+    
 
 }
