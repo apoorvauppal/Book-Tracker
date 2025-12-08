@@ -27,7 +27,9 @@ export default function HomeScreen({ navigation }) {
             data={books}
             keyExtractor={(item) => item._id}
             renderItem={({item}) => (
-                <TouchableOpacity>
+                <TouchableOpacity
+                
+                >
 
             )}
             >
