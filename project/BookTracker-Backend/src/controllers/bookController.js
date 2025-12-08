@@ -40,5 +40,9 @@ exports.updateBook = async (req, res) => {
     }
 };
 
-exports.deleteBook = async (req,res)
+exports.deleteBook = async (req, res) => {
+    try { 
+        const book = await Book.find 
+    }
+}
 
