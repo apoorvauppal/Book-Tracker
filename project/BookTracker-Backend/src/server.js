@@ -13,6 +13,6 @@ app.use(express.json({limit: '10mb'}));
 connectDB();
 
 app.use('/api/books', bookRoutes);
-app.get('/', (req, res)) => {
+app.get('/', (req, res) => {
     res.send({ api: 'BookTracker API Running' });
-}
+});
