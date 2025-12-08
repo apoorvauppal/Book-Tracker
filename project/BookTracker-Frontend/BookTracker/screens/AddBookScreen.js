@@ -48,7 +48,7 @@ export default function AddBookScreen ({navigation}){
             onChangeText={setAuthor}
             />
 
-            <Button title="Take Cover Photo">
+            <Button title="Take Cover Photo" onPress={takePhoto}/>
 
             </Button>
 
