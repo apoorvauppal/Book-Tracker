@@ -24,7 +24,10 @@ export default function AddBookScreen ({navigation}){
                 method: 'POST', 
                 headers: {'Content-Type': 'application/json'},
                 body: JSON.stringify(body)
-            }
+            });
+            navigation.goBack();
+        } catch (err){
+            
         }
 
     }
