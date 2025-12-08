@@ -24,7 +24,8 @@ export default function HomeScreen({ navigation }) {
             <Button title="Add Book" onPress={() => navigation.navigate('AddBook')} />
             
             <FlatList
-            
+            data={books}
+            keyExtractor=
             >
 
             </FlatList>
