@@ -11,6 +11,6 @@ exports.createBook = async (req, res) => {
 
 exports.getBooks = async (req, res) => {
     try { 
-        
+        const.filter = {}
     }
 }
