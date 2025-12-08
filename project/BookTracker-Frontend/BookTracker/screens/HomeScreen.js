@@ -21,7 +21,9 @@ export default function HomeScreen({ navigation }) {
 
     return(
         <View className="flex-1 p-4 bg-white">
-            
+            <Button title="Add Book">
+
+            </Button>
         </View>
     )
 
