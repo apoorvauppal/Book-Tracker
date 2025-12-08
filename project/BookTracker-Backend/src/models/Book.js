@@ -4,5 +4,6 @@ const BookSchema = new mongoose.Schema({
     title:{ type: String, required: true },
     author: { type: String },
     status: { type: String, enum: ['read', 'tbr'], default: 'tbr'},
-    rating: { type: Number, min}
+    rating: { type: Number, min: 1, max: 5},
+    comment: { type: String}
 })
