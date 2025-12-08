@@ -7,4 +7,8 @@ export default function AddBookScreen ({navigation}){
     const [rating, setRating] = useState('');
     const [comment, setComment] = useState('');
     const [cover, setCover] = useState(null);
+
+    async function takePhoto(){
+        
+    }
 }
