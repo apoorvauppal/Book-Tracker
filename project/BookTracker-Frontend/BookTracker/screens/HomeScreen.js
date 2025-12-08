@@ -20,7 +20,9 @@ export default function HomeScreen({ navigation }) {
     }, [navigation]);
 
     return(
-        <View className></View>
+        <View className="flex-1 p-4 bg-white">
+            
+        </View>
     )
 
 }
