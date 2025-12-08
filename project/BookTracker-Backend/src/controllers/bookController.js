@@ -5,6 +5,6 @@ exports.createBook = async (req, res) => {
         const book = await Book.create(req.body);
         res.status(201).json(book);
     } catch (err) {
-        res.status(500).
+        res.status(500).json({ error: 'Failed to create book' });
     }
-}
+};
