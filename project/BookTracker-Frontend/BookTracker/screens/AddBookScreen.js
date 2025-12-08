@@ -27,9 +27,8 @@ export default function AddBookScreen ({navigation}){
             });
             navigation.goBack();
         } catch (err){
-            
+            console.log('Failed to save book');
         }
-
     }
     
 }
