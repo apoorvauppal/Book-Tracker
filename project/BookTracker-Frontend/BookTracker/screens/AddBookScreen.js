@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import 
+import * as ImagePicker from 'expo-image-picker';
 
 export default function AddBookScreen ({navigation}){
     const [title, setTitle] = useState('');
