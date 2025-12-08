@@ -22,7 +22,8 @@ export default function AddBookScreen ({navigation}){
         try {
             await fetch('http://localhost:4000/api/books'), {
                 method: 'POST', 
-                headers: {'Content-Type'}
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify
             }
         }
 
