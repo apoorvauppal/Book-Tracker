@@ -15,4 +15,8 @@ export default function AddBookScreen ({navigation}){
             setCover(`data:imagee/jpeg;base64,${result.assets[0].base64}`);
         }
     }
+
+    async function saveBook()[
+        const body = { title, author, }
+    
 }
