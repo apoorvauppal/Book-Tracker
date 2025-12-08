@@ -34,7 +34,7 @@ export default function AddBookScreen ({navigation}){
 
     return (
         <View className="flex-1 p-4 bg-white">
-            <Text>
+            <Text classname="font-bold text-lg">
 
             </Text>
 
