@@ -45,8 +45,12 @@ export default function AddBookScreen ({navigation}){
             <TextInput
             placeholder="Author"
             className="border p-2 mt-3"
-            onChangeText={setTitle}
+            onChangeText={setAuthor}
             />
+
+            <Button>
+                
+            </Button>
 
 
 
