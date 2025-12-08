@@ -8,3 +8,7 @@ exports.createBook = async (req, res) => {
         res.status(500).json({ error: 'Failed to create book' });
     }
 };
+
+exports.getBooks = async (req, res) => {
+    
+}
