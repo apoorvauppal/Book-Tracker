@@ -36,7 +36,9 @@ exports.updateBook = async (req, res) => {
         if (!book) return res.status(404).json({ error: 'Book not found'});
         res.json(book);
     } catch (err) {
-        res.status(500).json({ error: 'Failed to update book'})
+        res.status(500).json({ error: 'Failed to update book'});
     }
-}
+};
+
+exports.deleteBook = async (req,res)
 
