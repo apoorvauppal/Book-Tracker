@@ -16,3 +16,5 @@ app.use('/api/books', bookRoutes);
 app.get('/', (req, res) => {
     res.send({ api: 'BookTracker API Running' });
 });
+
+const PORT = process.env.PORT || 4000; 
