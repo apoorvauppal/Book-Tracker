@@ -32,7 +32,8 @@ exports.getBooksById = async (req,res) => {
 
 exports.updateBook = async (req, res) => {
     try { 
-        const book = await Book.findByIdAndUpdate(req,params.id, req.)
+        const book = await Book.findByIdAndUpdate(req,params.id, req.body, { new: true});
+        
     }
 }
 
