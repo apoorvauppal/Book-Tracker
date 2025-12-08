@@ -37,6 +37,7 @@ export default function HomeScreen({ navigation }) {
                 />
                 <View>
                     <Text className="text-lg font-bold">{item.title}</Text>
+                    <Text></Text>
                 </View>
 
                 </TouchableOpacity>
