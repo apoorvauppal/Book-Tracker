@@ -20,7 +20,7 @@ export default function HomeScreen({ navigation }) {
     }, [navigation]);
 
     return(
-        <View></View>
+        <View className></View>
     )
 
 }
