@@ -13,6 +13,6 @@ exports.getBooks = async (req, res) => {
     try { 
         const filter = {};
         if (req.query.status) filter.status = requ.query.status;
-        const books = 
+        const books = (await Book.find(filter)).toSorted({ updatedAt: -1});
     }
 }
