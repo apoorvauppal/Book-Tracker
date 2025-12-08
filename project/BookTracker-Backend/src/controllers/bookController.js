@@ -20,7 +20,7 @@ exports.getBooks = async (req, res) => {
     }
 };
 
-exports.getBooksById = async (req,res) => {
+exports.getBookById = async (req,res) => {
     try { 
         const book = await Book.findById(req.params.id);
         if (!book) return res.status(404).json({ error: 'Book not found'});
