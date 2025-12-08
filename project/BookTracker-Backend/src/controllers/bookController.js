@@ -22,6 +22,6 @@ exports.getBooks = async (req, res) => {
 
 exports.getBooksById = asyn (req,res) => {
     try { 
-        const book = await
+        const book = await Book.findById(req.params.id)
     }
 }
