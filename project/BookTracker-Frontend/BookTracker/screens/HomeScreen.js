@@ -36,7 +36,7 @@ export default function HomeScreen({ navigation }) {
                 style={{ width: 60, height: 90, marginRight: 12, borderRadius: 6}}
                 />
                 <View>
-                    <Text></Text>
+                    <Text className="text-lg font-bold">{item.title}</Text>
                 </View>
 
                 </TouchableOpacity>
