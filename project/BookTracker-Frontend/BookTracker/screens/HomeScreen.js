@@ -14,6 +14,8 @@ export default function HomeScreen({ navigation }) {
         }
     }
 
-    
+    useEffect(() => {
+        
+    })
 
 }
