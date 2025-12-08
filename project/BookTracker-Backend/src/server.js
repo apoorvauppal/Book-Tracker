@@ -4,7 +4,7 @@ const dotenv = require('dotenv');
 const connectDB = require('./config/db');
 const bookRoutes = require('./routes/bookRoutes');
 
-dotenv.configure();
+dotenv.config();
 const app = express();
 
 app.use(cors());
