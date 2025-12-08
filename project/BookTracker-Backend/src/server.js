@@ -14,5 +14,5 @@ connectDB();
 
 app.use('/api/books', bookRoutes);
 app.get('/', (req, res)) => {
-    
+    res.send({ api: 'BookTracker API Running' });
 }
