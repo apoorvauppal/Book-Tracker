@@ -5,7 +5,9 @@ export default function HomeScreen({ navigation }) {
     const [books, setBooks] = useState([]);
 
     async function loadBooks() {
-        
+        try{
+            const res
+        }
     }
 
 }
