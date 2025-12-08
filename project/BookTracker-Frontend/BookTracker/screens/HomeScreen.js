@@ -29,7 +29,7 @@ export default function HomeScreen({ navigation }) {
             renderItem={({item}) => (
                 <TouchableOpacity
                 className="flex-row items-center p-3 border-b"
-                onPress={()}
+                onPress={() => navigation.navigate('BookDetails', {id: item._id})}
                 >
 
             )}
