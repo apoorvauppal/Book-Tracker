@@ -6,5 +6,5 @@ export default function AddBookScreen ({navigation}){
     const [status, setStatus] = useState('tbr');
     const [rating, setRating] = useState('');
     const [comment, setComment] = useState('');
-    const [cover, setr]
+    const [cover, setCover] = useState(null);
 }
