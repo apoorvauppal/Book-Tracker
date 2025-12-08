@@ -4,4 +4,8 @@ const dotenv = require('dotenv');
 const connectDB = require('./config/bookRoutes');
 const bookRoutes = require('./routes/bookRoutes');
 
+dotenv.configure();
+const app = express();
 
+app.use(cors());
+app.use(express.json([ limit: '10mb']))
