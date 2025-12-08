@@ -28,7 +28,8 @@ export default function HomeScreen({ navigation }) {
             keyExtractor={(item) => item._id}
             renderItem={({item}) => (
                 <TouchableOpacity
-                className
+                className="flex-row items-center p-3 border-b"
+                onPress={()}
                 >
 
             )}
