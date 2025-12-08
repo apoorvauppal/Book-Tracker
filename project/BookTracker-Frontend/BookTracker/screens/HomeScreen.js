@@ -26,7 +26,10 @@ export default function HomeScreen({ navigation }) {
             <FlatList
             data={books}
             keyExtractor={(item) => item._id}
-            renderItem={({item})}
+            renderItem={({item}) => (
+                <TouchableOpacity>
+
+            )}
             >
 
             </FlatList>
