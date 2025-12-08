@@ -16,7 +16,9 @@ export default function AddBookScreen ({navigation}){
         }
     }
 
-    async function saveBook()[
-        const body = { title, author, }
+    async function saveBook(){
+        const body = { title, author, status, rating: Number(rating) }
+
+    }
     
 }
