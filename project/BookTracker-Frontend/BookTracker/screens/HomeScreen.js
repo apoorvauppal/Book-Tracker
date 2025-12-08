@@ -32,7 +32,8 @@ export default function HomeScreen({ navigation }) {
                 onPress={() => navigation.navigate('BookDetails', {id: item._id})}
                 >
                 <Image
-                source={{ uri: item.coverImage || ''}}
+                source={{ uri: item.coverImage || 'https://via.placeholder.com/80'}}
+                
                 >
 
                 </Image>
