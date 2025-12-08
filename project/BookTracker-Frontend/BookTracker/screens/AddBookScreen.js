@@ -36,7 +36,10 @@ export default function AddBookScreen ({navigation}){
         <View className="flex-1 p-4 bg-white">
             <Text classname="font-bold text-lg">Add New Book</Text>
 
-            <TextInput>
+            <TextInput
+            placeholder="Title"
+            className=
+            >
 
             </TextInput>
 
