@@ -2,5 +2,7 @@ import { useState } from 'react';
 
 export default function AddBookScreen ({navigation}){
     const [title, setTitle] = useState('');
-    const [author, setAuthor] = useState('')
+    const [author, setAuthor] = useState('');
+    const [status, setStatus] = useState('tbr');
+    const [rating, setRating] = useState('')
 }
