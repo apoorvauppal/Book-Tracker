@@ -42,11 +42,7 @@ export default function HomeScreen({ navigation }) {
                 </TouchableOpacity>
 
             )}
-            >
-
-            </FlatList>
-
+            />
         </View>
-    )
-
+    );
 }
