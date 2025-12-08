@@ -1,5 +1,4 @@
-import React from 'react';
-import { Button, View, FlatList, TouchableOpacity} from 
+import { Button, View, FlatList, TouchableOpacity} from "react-native";
 import { useState, useEffect } from 'react';
 
 export default function HomeScreen({ navigation }) {
