@@ -20,7 +20,10 @@ export default function AddBookScreen ({navigation}){
         const body = { title, author, status, rating: Number(rating), comment, coverImage: cover };
 
         try {
-            await fetch('http://localhost:4000/api/books')
+            await fetch('http://localhost:4000/api/books'), {
+                method: 'POST', 
+                headers: {'Content-Type'}
+            }
         }
 
     }
