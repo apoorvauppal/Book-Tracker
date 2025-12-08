@@ -35,8 +35,10 @@ export default function HomeScreen({ navigation }) {
                 source={{ uri: item.coverImage || 'https://via.placeholder.com/80'}}
                 style={{ width: 60, height: 90, marginRight: 12, borderRadius: 6}}
                 />
+                <View>
+                    <Text></Text>
+                </View>
 
-                </Image>
                 </TouchableOpacity>
 
             )}
