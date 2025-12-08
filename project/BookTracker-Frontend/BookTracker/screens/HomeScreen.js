@@ -6,7 +6,7 @@ export default function HomeScreen({ navigation }) {
 
     async function loadBooks() {
         try{
-            const res 
+            const res = await fetch('http')
         }
     }
 
