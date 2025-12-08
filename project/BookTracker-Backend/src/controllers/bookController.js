@@ -43,7 +43,8 @@ exports.updateBook = async (req, res) => {
 exports.deleteBook = async (req, res) => {
     try { 
         const book = await Book.findByIdAndDelete(req.params.id);
-        if (!book) return res.status(404).json({ error: 'Book not found' }); 
+        if (!book) return res.status(404).json({ error: 'Book not found' });
+        res.json({ mesage: 'Book deleted' }); 
     }
 }
 
