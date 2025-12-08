@@ -42,7 +42,8 @@ exports.updateBook = async (req, res) => {
 
 exports.deleteBook = async (req, res) => {
     try { 
-        const book = await Book.findByIdAndUpdate(req.params) 
+        const book = await Book.findByIdAndDelete(req.params.id);
+        if (!book) 
     }
 }
 
