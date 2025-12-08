@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { View, Text, TextInput } from 'react-native';
+import { View, Text, TextInput, Button } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
 
 export default function AddBookScreen ({navigation}){
@@ -48,8 +48,8 @@ export default function AddBookScreen ({navigation}){
             onChangeText={setAuthor}
             />
 
-            <Button>
-                
+            <Button title="Take Cover Photo">
+
             </Button>
 
 
