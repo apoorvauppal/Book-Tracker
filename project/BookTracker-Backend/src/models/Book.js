@@ -8,3 +8,5 @@ const BookSchema = new mongoose.Schema({
     comment: { type: String},
     coverImage: { type: String}
 }, { timestamps: true });
+
+module.exports = mongoose.model('Book', BookSchema);
