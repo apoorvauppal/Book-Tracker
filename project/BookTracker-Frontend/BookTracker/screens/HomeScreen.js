@@ -9,7 +9,9 @@ export default function HomeScreen({ navigation }) {
             const res = await fetch('http://localhost:4000/api/books');
             const data = await res.json();
             setBooks(data);
-        } catc
+        } catch (err) {
+            console.log()
+        }
     }
 
 }
