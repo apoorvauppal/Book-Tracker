@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { View }
 import * as ImagePicker from 'expo-image-picker';
 
 export default function AddBookScreen ({navigation}){
@@ -30,5 +31,11 @@ export default function AddBookScreen ({navigation}){
             console.log('Failed to save book');
         }
     }
+
+    return (
+        <View>
+
+        </View>
+    )
     
 }
