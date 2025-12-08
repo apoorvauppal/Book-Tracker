@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { View, Text } from 'react-native';
+import { View, Text, TextInput } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
 
 export default function AddBookScreen ({navigation}){
@@ -34,9 +34,11 @@ export default function AddBookScreen ({navigation}){
 
     return (
         <View className="flex-1 p-4 bg-white">
-            <Text classname="font-bold text-lg">
+            <Text classname="font-bold text-lg">Add New Book</Text>
 
-            </Text>
+            <TextInput>
+
+            </TextInput>
 
         </View>
     )
