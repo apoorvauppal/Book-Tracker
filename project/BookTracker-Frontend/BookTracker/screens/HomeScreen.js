@@ -33,7 +33,7 @@ export default function HomeScreen({ navigation }) {
                 >
                 <Image
                 source={{ uri: item.coverImage || 'https://via.placeholder.com/80'}}
-                
+                stl
                 >
 
                 </Image>
