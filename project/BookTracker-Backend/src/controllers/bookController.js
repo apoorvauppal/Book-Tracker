@@ -14,5 +14,6 @@ exports.getBooks = async (req, res) => {
         const filter = {};
         if (req.query.status) filter.status = requ.query.status;
         const books = (await Book.find(filter)).toSorted({ updatedAt: -1});
-    }
+        res.json(books);
+    } catch (err)
 }
