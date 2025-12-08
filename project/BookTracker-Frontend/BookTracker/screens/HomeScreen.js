@@ -31,6 +31,7 @@ export default function HomeScreen({ navigation }) {
                 className="flex-row items-center p-3 border-b"
                 onPress={() => navigation.navigate('BookDetails', {id: item._id})}
                 >
+                    </TouchableOpacity>
 
             )}
             >
