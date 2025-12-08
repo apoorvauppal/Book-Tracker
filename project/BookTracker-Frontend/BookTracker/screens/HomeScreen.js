@@ -17,6 +17,10 @@ export default function HomeScreen({ navigation }) {
     useEffect(() => {
         const unsubscribe = navigation.addListener('focus', loadBooks);
         return unsubscribe;
-    }, [navigation])
+    }, [navigation]);
+
+    return(
+        <View></View>
+    )
 
 }
