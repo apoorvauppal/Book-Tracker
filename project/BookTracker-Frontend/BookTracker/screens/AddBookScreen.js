@@ -40,9 +40,15 @@ export default function AddBookScreen ({navigation}){
             placeholder="Title"
             className="border p-2 mt-3"
             onChangeText={setTitle}
-            >
+            />
 
-            </TextInput>
+            <TextInput
+            placeholder="Author"
+            className="border p-2 mt-3"
+            onChangeText={setTitle}
+            />
+
+
 
         </View>
     )
