@@ -49,7 +49,7 @@ export default function AddBookScreen ({navigation}){
             />
 
             <Button title="Take Cover Photo" onPress={takePhoto}/>
-            {cover && <Image}
+            {cover && <Image source={{ uri: cover}}>}
 
 
 
