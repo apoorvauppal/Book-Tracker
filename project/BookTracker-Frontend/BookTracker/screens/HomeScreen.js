@@ -51,7 +51,13 @@ export default function HomeScreen({ navigation }) {
         position: "absolute",
         bottom: 90,
         right: 20,
-        backgroundColor: "#"
+        backgroundColor: "#000",
+        width: 60,
+        height: 60, 
+        borderRadius: 30,
+        justifyContent: "center",
+        alignItems: "center",
+        
       }}
       >
 
