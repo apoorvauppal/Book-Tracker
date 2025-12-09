@@ -13,9 +13,20 @@ export default function Tabs() {
             name="Home"
             component={HomeScreen}
             options={{ tabBarLabel: "Home" }}
-            >
+            />
 
-            </Tab.screen>
+            <Tab.screen
+            name="Read"
+            component={HomeScreen}
+            options={{ tabBarLabel: "Home" }}
+            />
+
+            <Tab.screen
+            name="Home"
+            component={HomeScreen}
+            options={{ tabBarLabel: "Home" }}
+            />
+
 
         </Tab.Navigator>
     )
