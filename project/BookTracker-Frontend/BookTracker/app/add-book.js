@@ -29,7 +29,7 @@ export default function AddBookScreen ({navigation}){
                 headers: {'Content-Type': 'application/json'},
                 body: JSON.stringify(body)
             });
-            navigation.goBack();
+            router.back();
         } catch (err){
             console.log('Failed to save book');
         }
