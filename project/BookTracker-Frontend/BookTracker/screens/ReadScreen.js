@@ -36,8 +36,8 @@ export default function ReadScreen() {
         renderItem={({ item }) => (
             <View style={styles.card}>
             <Text style={styles.title}>{item.title}</Text>
-            <Text style={styles.title}>{item.title}</Text>
-
+            <Text style={styles.author}>{item.author}</Text>
+            
             </View>
         )}
         >
