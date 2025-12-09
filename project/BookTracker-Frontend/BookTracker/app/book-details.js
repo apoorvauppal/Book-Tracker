@@ -1,10 +1,11 @@
 import { useEffect, useState } from 'react';
 import { Text, View, Image, Button } from 'react-native';
-import { useLocalSearchParams, UseRouter } from 'expo-router';
+import { useLocalSearchParams, useRouter } from 'expo-router';
 
 export default function BookDetails({ route, navigation }){
     const { id } = useLocalSearchParams();
     const [book, setBook] = useState(null);
+    const router = useRouter();
 
     async function loadBook() {
         const res = await fetch(`http://localhost:4000/api/books/${id}`);
