@@ -31,7 +31,9 @@ export default function BookDetailsScreen({ route, navigation }){
                 <Button
                 title="Mark as Read"
                 onPress={async() => {
-                    await fetch(``)
+                    await fetch(`{BASE_URL/api/books/$id}`, {
+                        method: "PUT",
+                    })
                 }}
                 >
                 </Button>
