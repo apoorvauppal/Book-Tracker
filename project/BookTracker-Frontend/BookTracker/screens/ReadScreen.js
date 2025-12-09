@@ -8,6 +8,7 @@ export default function ReadScreen() {
         try {
             const res = await fetch(`{BASE_URL}/api/books?status=read`);
             const data = await res.json();
-        }
+            setBooks(data);
+        } catch (err)
     }
 }
