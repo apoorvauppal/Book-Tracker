@@ -3,7 +3,7 @@ import { View, Text, TextInput, Button, Image } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
 import { useRouter } from 'expo-router';
 
-export default function AddBookScreen ({navigation}){
+export default function AddBook ({navigation}){
     const [title, setTitle] = useState('');
     const [author, setAuthor] = useState('');
     const [status, setStatus] = useState('tbr');
