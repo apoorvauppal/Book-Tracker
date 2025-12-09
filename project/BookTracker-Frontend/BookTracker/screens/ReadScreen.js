@@ -6,7 +6,7 @@ export default function ReadScreen() {
 
     async function loadReadBooks() {
         try {
-            const res = await(fetch)
+            const res = await fetch(`{BASE_URL}`)
         }
     }
 }
