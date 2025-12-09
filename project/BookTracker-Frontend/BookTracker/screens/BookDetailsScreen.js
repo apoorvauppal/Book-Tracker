@@ -34,7 +34,7 @@ export default function BookDetailsScreen({ route, navigation }){
                     await fetch(`{BASE_URL/api/books/$id}`, {
                         method: "PUT",
                         headers: {"Content-Type": "application/json"},
-                        body: JSON.stringify
+                        body: JSON.stringify({ status: "read"}),
                     })
                 }}
                 >
