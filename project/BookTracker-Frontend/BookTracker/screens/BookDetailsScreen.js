@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react';
 import { Text, View, Image, Button } from 'react-native';
-import { BASE_URL } from 
+import { BASE_URL } from "../src/config";
 
 export default function BookDetaislScreen({ route, navigation }){
     const { id } = route.params;
     const [book, setBook] = useState(null);
 
     async function loadBook() {
-        const res = await fetch(`http://localhost:4000/api/books/${id}`);
+const res = await fetch(`${BASE_URL}/api/books/${id}`);
         const data = await res.json();
         setBook(data);
     }
