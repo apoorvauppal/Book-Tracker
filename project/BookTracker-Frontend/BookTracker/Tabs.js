@@ -2,14 +2,14 @@ import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import HomeScreen from "./screens/HomeScreen";
 import ReadScreen from "./screens/ReadScreen";
 import WishlistScreen from "./screens/WishListScreen";
-import { Text } from 'react-native'
+import { Text } from 'react-native';
 
 const Tab = createBottomTabNavigator();
 
 export default function Tabs() {
     return (
         <Tab.Navigator
-      screenOptions={({ route }) => ({
+        screenOptions={({ route }) => ({
         headerShown: false,
         tabBarShowLabel: false,
         tabBarIcon: ({ color }) => {
