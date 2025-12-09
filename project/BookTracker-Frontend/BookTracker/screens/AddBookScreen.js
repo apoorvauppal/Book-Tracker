@@ -12,7 +12,7 @@ export default function AddBookScreen ({navigation}){
     const [cover, setCover] = useState(null);
 
     async function takePhoto(){
-        const result = await ImagePicker.launchCameraAsync({ base64: true});
+        const status = await ImagePicker.launchCameraAsync({ base64: true});
         if (!result.canceled) {
             setCover(`data:imagee/jpeg;base64,${result.assets[0].base64}`);
         }
