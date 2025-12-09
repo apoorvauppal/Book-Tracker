@@ -7,7 +7,9 @@ export default function App(){
     return(
         <NavigationContainer>
             <Stack.Navigator>
-
+                <Stack.Screen>
+                    
+                </Stack.Screen>
             </Stack.Navigator>
         </NavigationContainer>
     )
