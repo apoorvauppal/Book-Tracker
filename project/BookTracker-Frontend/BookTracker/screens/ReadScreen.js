@@ -2,7 +2,6 @@ import { useState, useCallback } from 'react';
 import { BASE_URL } from "../src/config";
 import { useFocusEffect } from '@react-navigation/native';
 import { View, Text, FlatList, StyleSheet } from 'react-native';
-import * as ImagePicker from 'expo-image-picker';
 
 export default function ReadScreen() {
     const [books, setBooks] = useState([]);
