@@ -57,6 +57,8 @@ export default function HomeScreen({ navigation }) {
         borderRadius: 30,
         justifyContent: "center",
         alignItems: "center",
+        shadowColor: "#000",
+        shadowOpacity: 0.3,
         
       }}
       >
