@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { Text } from 'react-native';
 
 export default function BookDetaislScreen({ route, navigation }){
     const { id } = route.params;
@@ -13,5 +14,7 @@ export default function BookDetaislScreen({ route, navigation }){
     useEffect(() => {loadBook(); }, []);
 
     if (!book) return <Text>Loading...</Text>
+
+    return 
 
 }
