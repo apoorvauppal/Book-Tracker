@@ -41,8 +41,8 @@ export default function BookDetailsScreen({ route, navigation }){
                 />
             )}
 
-            <View>
-            </View>
+            <View
+            style={{ height: 12}}/>
 
             <Button title="Delete" color="red" onPress={async () => {
                 await fetch(`${BASE_URL}/api/books/${id}`, { method: "DELETE" });
