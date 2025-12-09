@@ -11,7 +11,7 @@ const Stack = createNativeStackNavigator();
 export default function App(){
     return(
         <NavigationContainer>
-            <Stack.Navigator>
+            <Stack.Navigator screenOptions={{headerShown: false}}>
                 <Stack.Screen name="Home" component={HomeScreen} />
                 <Stack.Screen name="AddBook" component={AddBookScreen} />
                 <Stack.Screen name="BookDetails" component={BookDetaislScreen} />
