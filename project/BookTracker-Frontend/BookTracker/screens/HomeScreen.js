@@ -6,7 +6,7 @@ export default function HomeScreen({ navigation }) {
 
   async function loadBooks() {
     try {
-      const res = await fetch("http://localhost:4000/api/books");
+      const res = await fetch("http://localhost:3000/api/books");
       const data = await res.json();
       setBooks(data);
     } catch (err) {
