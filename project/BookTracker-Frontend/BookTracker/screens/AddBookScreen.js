@@ -65,7 +65,7 @@ export default function AddBookScreen ({navigation}){
         placeholder="Book title"
         />
 
-        <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Title *</Text>
+        <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Author *</Text>
         
         <TextInput
         value={title}
