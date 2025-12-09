@@ -4,6 +4,7 @@ import AddBookScreen from "./screens/AddBookScreen";
 import HomeScreen from "./screens/HomeScreen";
 import BookDetaislScreen from "./screens/BookDetailsScreen";
 import ReadScreen from "./screens/ReadScreen";
+import Tabs from "./Tabs";
 import WishlistScreen from "./screens/WishListScreen";
 
 const Stack = createNativeStackNavigator();
