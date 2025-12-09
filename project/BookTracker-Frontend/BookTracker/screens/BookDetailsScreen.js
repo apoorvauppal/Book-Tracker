@@ -23,7 +23,10 @@ export default function BookDetaislScreen({ route, navigation }){
             />
 
             <Text className="text-2x1 font-bold mt-3">{book.title}</Text>
-            <Text className="text-gray-500">{book.title}</Text>
+            <Text className="text-gray-500">{book.author}</Text>
+
+            <Button>
+
 
         </View>
     )
