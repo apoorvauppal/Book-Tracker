@@ -3,6 +3,7 @@ import { useState, useEffect } from 'react';
 
 export default function Index() {
     const [books, setBooks] = useState([]);
+    const router = useRouter();
 
     async function loadBooks() {
         try{
