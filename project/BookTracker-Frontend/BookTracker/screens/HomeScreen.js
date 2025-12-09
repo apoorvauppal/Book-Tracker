@@ -1,12 +1,13 @@
 import { Button, View, FlatList, TouchableOpacity, Image, Text } from "react-native";
 import { useState, useEffect } from "react";
+import 
 
 export default function HomeScreen({ navigation }) {
   const [books, setBooks] = useState([]);
 
   async function loadBooks() {
     try {
-      const res = await fetch("http://localhost:3000/api/books");
+      const res = await fetch(`${BASE_URL}/api/books/${id}`);
       const data = await res.json();
       setBooks(data);
     } catch (err) {
