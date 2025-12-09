@@ -49,6 +49,8 @@ export default function HomeScreen({ navigation }) {
 
       <View
         style={{
+          position: "absolute",
+          bottom:
           height: 70,
           flexDirection: "row",
           justifyContent: "space-around",
