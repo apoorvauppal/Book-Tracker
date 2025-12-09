@@ -48,7 +48,10 @@ export default function HomeScreen({ navigation }) {
       <TouchableOpacity
       onPress={() => navigation.navigate("AddBook")}
       style={{
-        position: "absolute"
+        position: "absolute",
+        bottom: 90,
+        right: 20,
+        backgroundColor: "#"
       }}
       >
 
