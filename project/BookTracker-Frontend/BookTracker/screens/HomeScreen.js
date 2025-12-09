@@ -47,33 +47,6 @@ export default function HomeScreen({ navigation }) {
         />
       </View>
 
-      <View
-        style={{
-          position: "absolute",
-          bottom: 0,
-          left: 0,
-          right: 0,
-          height: 70,
-          flexDirection: "row",
-          justifyContent: "space-around",
-          alignItems: "center",
-          borderTopWidth: 1,
-          borderColor: "#ddd",
-          backgroundColor: "white",
-        }}
-      >
-        <TouchableOpacity onPress={() => navigation.navigate("Home")}>
-          <Text style={{ fontSize: 14 }}>🏠 Home</Text>
-        </TouchableOpacity>
-
-        <TouchableOpacity onPress={() => navigation.navigate("Read")}>
-          <Text style={{ fontSize: 14 }}>📘 Read</Text>
-        </TouchableOpacity>
-
-        <TouchableOpacity onPress={() => navigation.navigate("Wishlist")}>
-          <Text style={{ fontSize: 14 }}>💛 Wishlist</Text>
-        </TouchableOpacity>
-      </View>
     </View>
   );
 }
