@@ -33,6 +33,9 @@ export default function ReadScreen() {
         data={books}
         keyExtractor={(item) => item._id}
         contentContainerStyle={{ padding: 16 }}
+        renderItem={({ item }) => (
+            <View></View>
+        )}
         >
 
         </FlatList>
