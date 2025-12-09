@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { View, Text, TextInput, Button, Image } from 'react-native';
-import * as ImagePicker from 'expo-image-picker';
+// import * as ImagePicker from 'expo-image-picker';
 
 export default function AddBookScreen ({navigation}){
     const [title, setTitle] = useState('');
@@ -8,7 +8,7 @@ export default function AddBookScreen ({navigation}){
     const [status, setStatus] = useState('tbr');
     const [rating, setRating] = useState('');
     const [comment, setComment] = useState('');
-    const [cover, setCover] = useState(null);
+    // const [cover, setCover] = useState(null);
 
     // async function takePhoto(){
     //     const result = await ImagePicker.launchCameraAsync({ base64: true});
