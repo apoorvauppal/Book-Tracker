@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 
 export default function BookDetaislScreen({ route, navigation }){
     const { id } = route.params;
@@ -10,6 +10,6 @@ export default function BookDetaislScreen({ route, navigation }){
         setBook(data);
     }
 
+    useEffect(() => loadBook(); })
 
-    
 }
