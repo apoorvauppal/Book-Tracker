@@ -34,7 +34,9 @@ export default function ReadScreen() {
     )
 
     const styles = StyleSheet.create({
-
+        card: {
+            backgroundColo
+        }
     })
 
 }
