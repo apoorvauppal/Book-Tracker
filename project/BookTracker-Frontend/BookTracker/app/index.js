@@ -1,7 +1,7 @@
 import { Button, View, FlatList, TouchableOpacity, Image, Text} from "react-native";
 import { useState, useEffect } from 'react';
 
-export default function Index({ navigation }) {
+export default function Index() {
     const [books, setBooks] = useState([]);
 
     async function loadBooks() {
