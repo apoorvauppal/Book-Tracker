@@ -111,6 +111,13 @@ export default function AddBookScreen ({navigation}){
 
         <TouchableOpacity
         onPress={takePhoto}
+        style={{
+            backgroundColor: "#eee",
+            padding: 10,
+            borderRadius: 10,
+            marginBottom: 16, 
+            alignItems: "center"
+        }}
         >
         </TouchableOpacity>
         
