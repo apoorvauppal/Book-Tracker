@@ -17,7 +17,7 @@ export default function BookDetailsScreen({ route, navigation }){
     if (!book) return <Text>Loading...</Text>
 
     return (
-        <View className="flex-1 p-4 bg-white">
+        <View style={{ flex: 1, padding: 16, backgroundColor: "white" }}>
             <Image
             source={{ uri: book.coverImage || 'https://via.placeholder.com/120'}}
             style={{ width: 120, height: 180}}
@@ -26,7 +26,7 @@ export default function BookDetailsScreen({ route, navigation }){
             <Text style={{ fontSize: 24, fontWeight: "bold", marginTop: 12 }}>
                 {book.title}
             </Text>            
-            
+
             <Text style={{ color: "#666" }}>{book.author}</Text>
 
 
