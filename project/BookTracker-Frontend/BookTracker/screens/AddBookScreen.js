@@ -51,7 +51,8 @@ export default function AddBookScreen ({navigation}){
             <Button title="Take Cover Photo" onPress={takePhoto}/>
             {cover && <Image source={{ uri: cover}} style={{ width: 100, height: 150, marginTop: 10 }}/>}
 
-            
+            <Button title=>
+
 
         </View>
     )
