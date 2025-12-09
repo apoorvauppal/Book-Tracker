@@ -32,7 +32,7 @@ exports.getBookById = async (req,res) => {
 
 exports.updateBook = async (req, res) => {
     try { 
-        const book = await Book.findByIdAndUpdate(req,params.id, req.body, { new: true});
+        const book = await Book.findByIdAndUpdate(req.params.id, req.body, { new: true});
         if (!book) return res.status(404).json({ error: 'Book not found'});
         res.json(book);
     } catch (err) {
