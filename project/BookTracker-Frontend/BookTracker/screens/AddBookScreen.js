@@ -49,8 +49,7 @@ export default function AddBookScreen ({navigation}){
             />
 
             <Button title="Take Cover Photo" onPress={takePhoto}/>
-
-            </Button>
+            {cover && <Image}
 
 
 
