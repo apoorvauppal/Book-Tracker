@@ -35,11 +35,14 @@ export default function BookDetailsScreen({ route, navigation }){
                         method: "PUT",
                         headers: {"Content-Type": "application/json"},
                         body: JSON.stringify({ status: "read"}),
-                    })
+                    });
+                    navigation.goBack();
                 }}
-                >
-                </Button>
+                />
             )}
+
+            <View>
+            </View>
 
             <Button title="Delete" color="red" onPress={async () => {
                 await fetch(`${BASE_URL}/api/books/${id}`, { method: "DELETE" });
