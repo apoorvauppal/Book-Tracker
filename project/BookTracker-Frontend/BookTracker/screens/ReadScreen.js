@@ -29,7 +29,10 @@ export default function ReadScreen() {
     }
 
     return (
-        <FlatList>
+        <FlatList
+        
+        >
+
         </FlatList>
     )
 
