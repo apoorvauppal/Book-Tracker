@@ -8,19 +8,19 @@ const Tab = createBottomTabNavigator();
 export default function Tabs() {
     return (
         <Tab.Navigator screenOptions={{ headerShown: false }}>
-            <Tab.screen
+            <Tab.Screen
             name="Home"
             component={HomeScreen}
             options={{ tabBarLabel: "Home" }}
             />
 
-            <Tab.screen
+            <Tab.Screen
             name="Read"
             component={ReadScreen}
             options={{ tabBarLabel: "Read" }}
             />
 
-            <Tab.screen
+            <Tab.Screen
             name="Wishlist"
             component={WishlistScreen}
             options={{ tabBarLabel: "Wishlist" }}
