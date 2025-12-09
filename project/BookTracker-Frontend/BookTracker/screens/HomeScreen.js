@@ -31,8 +31,13 @@ export default function HomeScreen({ navigation }) {
           keyExtractor={(item) => item._id.toString()}
           renderItem={({ item }) => (
             <TouchableOpacity
-              className="flex-row items-center p-3 border-b"
-              onPress={() => navigation.navigate("BookDetails", { id: item._id.toString() })}
+              style={{
+                flexDirection: "row",
+                alignItems: "center",
+                padding: 12,
+                borderBottomWidth: 1,
+                borderColor: "#ddd",
+              }}              onPress={() => navigation.navigate("BookDetails", { id: item._id.toString() })}
             >
               <Image
                 source={{ uri: item.coverImage || "https://via.placeholder.com/80" }}
