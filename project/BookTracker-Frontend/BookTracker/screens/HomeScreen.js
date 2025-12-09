@@ -46,10 +46,10 @@ export default function HomeScreen({ navigation }) {
               />
 
               <View>
-<Text style={{ fontSize: 18, fontWeight: "bold" }}>
+                <Text style={{ fontSize: 18, fontWeight: "bold" }}>
                   {item.title}
                 </Text>
-                <Text className="text-gray-500">{item.author}</Text>
+                <Text style={{ color: "#666" }}>{item.author}</Text>
               </View>
             </TouchableOpacity>
           )}
