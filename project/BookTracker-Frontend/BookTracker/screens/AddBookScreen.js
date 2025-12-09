@@ -122,7 +122,12 @@ export default function AddBookScreen ({navigation}){
         <Text>Take Cover Photo</Text>
         </TouchableOpacity>
 
-        {cover }
+        {cover && (
+            <Image 
+            source={{}}
+            >
+            </Image>
+        )}
         
         <TouchableOpacity 
         onPress={saveBook}
