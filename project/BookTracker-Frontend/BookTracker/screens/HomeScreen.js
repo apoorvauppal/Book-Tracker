@@ -60,7 +60,8 @@ export default function HomeScreen({ navigation }) {
         shadowColor: "#000",
         shadowOpacity: 0.3,
         shadowRadius: 6,
-        elevation: 5
+        elevation: 5, 
+        zIndex: 99,
       }}
       >
       <Text style={{ color: "white", fontSize: 32 }}>＋</Text>
