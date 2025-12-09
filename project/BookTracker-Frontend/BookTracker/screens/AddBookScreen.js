@@ -53,7 +53,12 @@ export default function AddBookScreen ({navigation}){
         <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Title *</Text>
         
         <TextInput
-        value
+        value={title}
+        onChangeText={setTitle}
+        style={{
+            borderWidth: 1,
+            borderColor: "#"
+        }}
         >
 
         </TextInput>
