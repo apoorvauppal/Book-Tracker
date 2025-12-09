@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { View, Text, TextInput, Button } from 'react-native';
+import { View, Text, TextInput, Button, Image } from 'react-native';
 import * as ImagePicker from 'expo-image-picker';
 
 export default function AddBookScreen ({navigation}){
@@ -49,9 +49,9 @@ export default function AddBookScreen ({navigation}){
             />
 
             <Button title="Take Cover Photo" onPress={takePhoto}/>
-            {cover && <Image source={{ uri: cover}} style={{ width: 100}}>}
+            {cover && <Image source={{ uri: cover}} style={{ width: 100, height: 150, marginTop: 10 }}/>}
 
-
+            
 
         </View>
     )
