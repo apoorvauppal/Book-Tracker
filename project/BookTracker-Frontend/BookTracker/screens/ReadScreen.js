@@ -22,7 +22,7 @@ export default function ReadScreen() {
 
     if (books.length === 0){
         return (
-            <View>
+            <View style={styles.center}>
             </View>
         )
     }
