@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import 
+import { BASE_URL } from "../src/config";
 
 export default function ReadScreen() {
     const [books, setBooks] = useState([]);
