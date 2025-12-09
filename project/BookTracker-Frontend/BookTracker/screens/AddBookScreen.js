@@ -46,7 +46,7 @@ export default function AddBookScreen ({navigation}){
 
     return (
     <View style={{ flex: 1, padding: 20, backgroundColor: "white" }}>
-    <Text style={{ fontSize: 28, fontWeight: "bold", marginBottom: 20 }}>
+        <Text style={{ fontSize: 28, fontWeight: "bold", marginBottom: 20 }}>
             Add New Book
         </Text>
             <TextInput
