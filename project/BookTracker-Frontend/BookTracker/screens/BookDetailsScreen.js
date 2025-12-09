@@ -26,6 +26,9 @@ export default function BookDetailsScreen({ route, navigation }){
             <Text className="text-2x1 font-bold mt-3">{book.title}</Text>
             <Text className="text-gray-500">{book.author}</Text>
 
+
+            
+
             <Button title="Delete" color="red" onPress={async () => {
                 await fetch(`${BASE_URL}/api/books/${id}`, { method: "DELETE" });
                 navigation.goBack();
