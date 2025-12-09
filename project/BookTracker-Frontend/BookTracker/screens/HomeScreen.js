@@ -20,9 +20,9 @@ export default function HomeScreen({ navigation }) {
   }, [navigation]);
 
   return (
-    <View className="flex-1 bg-white relative">
+    <View style={{ flex: 1, backgroundColor: "white", position: "relative" }}>
 
-      <View className="flex-1 p-4">
+      <View style={{ flex: 1, padding: 16 }}>
 
         <FlatList
           data={books}
