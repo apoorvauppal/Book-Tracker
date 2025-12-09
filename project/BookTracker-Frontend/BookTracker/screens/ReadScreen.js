@@ -48,11 +48,10 @@ export default function ReadScreen() {
             </View>
         )}
         />
+    );
+}
 
-        </FlatList>
-    )
-
-    const styles = StyleSheet.create({
+const styles = StyleSheet.create({
         card: {
     backgroundColor: "#fff",
     borderRadius: 12,
