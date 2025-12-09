@@ -30,7 +30,8 @@ export default function ReadScreen() {
 
     return (
         <FlatList
-        
+        data={books}
+        keyExtractor={(item) => }
         >
 
         </FlatList>
