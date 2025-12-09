@@ -16,6 +16,6 @@ export default function ReadScreen() {
     }
 
     useEffect(() => {
-        
-    })
+        loadReadBooks();
+    }, []);
 }
