@@ -37,7 +37,9 @@ export default function ReadScreen() {
             <View style={styles.card}>
             <Text style={styles.title}>{item.title}</Text>
             <Text style={styles.author}>{item.author}</Text>
-            
+            {item.rating && (
+                <Text style={styles.rating}></Text>
+            )}
             </View>
         )}
         >
