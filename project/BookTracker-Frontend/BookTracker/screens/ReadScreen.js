@@ -35,8 +35,36 @@ export default function ReadScreen() {
 
     const styles = StyleSheet.create({
         card: {
-            backgroundColo
-        }
+    backgroundColor: "#fff",
+    borderRadius: 12,
+    padding: 16,
+    marginBottom: 12,
+    shadowColor: "#000",
+    shadowOpacity: 0.1,
+    shadowRadius: 6,
+    elevation: 3,
+  },
+  title: {
+    fontSize: 18,
+    fontWeight: "bold",
+  },
+  author: {
+    color: "#666",
+    marginBottom: 4,
+  },
+  rating: {
+    marginTop: 6,
+    fontWeight: "600",
+  },
+  comment: {
+    marginTop: 6,
+    color: "#444",
+  },
+  center: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+  },
     })
 
 }
