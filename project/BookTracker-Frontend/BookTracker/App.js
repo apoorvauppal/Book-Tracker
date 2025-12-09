@@ -1,7 +1,7 @@
 import { NavigationContainer } from "@react-navigation/native";
 import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import AddBookScreen from "./screens/AddBookScreen";
-import BookDetaislScreen from "./screens/BookDetailsScreen";
+import BookDetailsScreen from "./screens/BookDetailsScreen";
 import Tabs from "./Tabs";
 
 const Stack = createNativeStackNavigator();
