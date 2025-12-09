@@ -10,6 +10,8 @@ export default function BookDetaislScreen({ route, navigation }){
         setBook(data);
     }
 
-    useEffect(() => loadBook(); })
+    useEffect(() => {loadBook(); }, []);
+
+    uf
 
 }
