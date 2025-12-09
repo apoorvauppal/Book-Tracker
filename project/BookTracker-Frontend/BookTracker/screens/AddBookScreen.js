@@ -46,6 +46,7 @@ export default function AddBookScreen ({navigation}){
             if (!res.ok) throw new Error("Failed to save");
             navigation.goBack();
         } catch (err){
+            console.error(err);
             Alert.alert("Error", "Failed to save book");
         }
     }
