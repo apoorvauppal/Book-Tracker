@@ -18,4 +18,11 @@ export default function ReadScreen() {
     useEffect(() => {
         loadReadBooks();
     }, []);
+
+    if (books.length === 0){
+        return (
+            <View>
+            </View>
+        )
+    }
 }
