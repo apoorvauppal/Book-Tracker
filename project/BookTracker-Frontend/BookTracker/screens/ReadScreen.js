@@ -3,7 +3,7 @@ import { View, Text } from 'react-native';
 export default function ReadScreen() {
     return( 
         <View className="flex-1 items-center justify-center">
-            <Text></Text>
+            <Text>Books You've Finished</Text>
         </View>
     )
 }
