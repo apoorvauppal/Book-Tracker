@@ -13,7 +13,7 @@ export default function AddBookScreen ({navigation}){
 
     async function takePhoto(){
         const status = await ImagePicker.requestCameraPermissionsAsync();
-        if
+        if(status !== 'granted')
     }
 
     async function saveBook(){
