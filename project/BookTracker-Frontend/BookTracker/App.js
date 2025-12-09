@@ -1,11 +1,12 @@
+import { NavigationContainer } from "@react-navigation/native";
+import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import AddBookScreen from "./screens/AddBookScreen";
 import HomeScreen from "./screens/HomeScreen";
 import BookDetaislScreen from "./screens/BookDetailsScreen";
 import ReadScreen from "./screens/ReadScreen";
 import WishlistScreen from "./screens/WishListScreen";
-import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 
-const Tab = createBottomTabNavigator();
+const Stack = createNativeStackNavigator();
 
 export default function App(){
     return(
