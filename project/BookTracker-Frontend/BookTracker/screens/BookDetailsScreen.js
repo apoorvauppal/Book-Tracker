@@ -22,7 +22,7 @@ export default function BookDetaislScreen({ route, navigation }){
             style={{ width: 120, height: 180}}
             />
 
-            <Text></Text>
+            <Text className="text-2x1 font-bold mt-3">{book.title}</Text>
 
         </View>
     )
