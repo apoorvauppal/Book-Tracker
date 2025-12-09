@@ -37,7 +37,8 @@ export default function HomeScreen({ navigation }) {
                 padding: 12,
                 borderBottomWidth: 1,
                 borderColor: "#ddd",
-              }}              onPress={() => navigation.navigate("BookDetails", { id: item._id.toString() })}
+              }}              
+              onPress={() => navigation.navigate("BookDetails", { id: item._id.toString() })}
             >
               <Image
                 source={{ uri: item.coverImage || "https://via.placeholder.com/80" }}
@@ -45,7 +46,9 @@ export default function HomeScreen({ navigation }) {
               />
 
               <View>
-                <Text className="text-lg font-bold">{item.title}</Text>
+<Text style={{ fontSize: 18, fontWeight: "bold" }}>
+                  {item.title}
+                </Text>
                 <Text className="text-gray-500">{item.author}</Text>
               </View>
             </TouchableOpacity>
