@@ -30,6 +30,9 @@ export default function BookDetailsScreen({ route, navigation }){
             {book.status !== "read" && (
                 <Button
                 title="Mark as Read"
+                onPress={async() => {
+                    await fetch(``)
+                }}
                 >
                 </Button>
             )}
