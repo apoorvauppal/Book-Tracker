@@ -76,6 +76,7 @@ export default function AddBookScreen ({navigation}){
             marginBottom: 16,
         }}
         placeholder="Author name"
+        placeholderTextColor="#888"
         />
 
         <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Comment</Text>
@@ -91,6 +92,7 @@ export default function AddBookScreen ({navigation}){
             marginBottom: 16,
         }}
         placeholder="Notes about the book..."
+        placeholderTextColor="#888"
         />
         
         <TouchableOpacity 
