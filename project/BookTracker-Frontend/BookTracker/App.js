@@ -14,7 +14,7 @@ export default function App(){
                 <Stack.Screen name="Tabs" component={Tabs} />
                 <Stack.Screen name="AddBook" component={AddBookScreen} />
                 <Stack.Screen name="BookDetails" component={BookDetaislScreen} />
-                <Stack.Screen name="AddBook" component={AddBoo}></Stack.Screen>
+                <Stack.Screen name="AddBook" component={AddBookScreen}/>
 
             </Stack.Navigator>
         </NavigationContainer>
