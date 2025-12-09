@@ -43,11 +43,11 @@ export default function ReadScreen() {
             )}
 
             {item.comment && (
-                <Text style={styles.comment}></Text>
+                <Text style={styles.comment}>{item.comment}</Text>
             )}
             </View>
         )}
-        >
+        />
 
         </FlatList>
     )
