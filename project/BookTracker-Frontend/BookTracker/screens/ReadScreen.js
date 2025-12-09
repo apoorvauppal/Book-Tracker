@@ -18,7 +18,7 @@ export default function ReadScreen() {
 
     useFocusEffect(
         useCallback(() => {
-        loadBooks(); // runs every time the screen comes into focus
+        loadReadBooks(); // runs every time the screen comes into focus
   }, [])
 );
 
