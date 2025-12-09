@@ -32,7 +32,7 @@ export default function AddBookScreen ({navigation}){
         };
 
         try {
-            
+            const rest = await fetch("http://localhost:4000/api/books")
         }
     }
 
