@@ -33,6 +33,7 @@ export default function BookDetailsScreen({ route, navigation }){
                 onPress={async() => {
                     await fetch(`{BASE_URL/api/books/$id}`, {
                         method: "PUT",
+                        headers: {"Content-Type": "application/json"}
                     })
                 }}
                 >
