@@ -39,9 +39,9 @@ export default function AddBookScreen ({navigation}){
                 body: JSON.stringify(newBook),
             });
 
-            const text = await res.text(); // 👈 IMPORTANT
-            console.log("STATUS:", res.status);
-            console.log("RESPONSE:", text);
+            // const text = await res.text(); // 👈 IMPORTANT
+            // console.log("STATUS:", res.status);
+            // console.log("RESPONSE:", text);
 
             if (!res.ok) throw new Error("Failed to save");
             navigation.goBack();
