@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Text, View, Image, Button } from 'react-native';
-import { useLocalSearchParams,  } from 'expo-router';
+import { useLocalSearchParams, UseRouter } from 'expo-router';
 
-export default function BookDetaislScreen({ route, navigation }){
+export default function BookDetails({ route, navigation }){
     const { id } = route.params;
     const [book, setBook] = useState(null);
 
