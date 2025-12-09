@@ -7,7 +7,7 @@ export default function RootLayout() {
       <Stack
         screenOptions={{
           headerStyle: { backgroundColor: "#fff" },
-          
+          headerTintColor: "#000",
         }}
       />
   );
