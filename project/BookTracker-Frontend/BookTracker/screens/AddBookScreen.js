@@ -94,10 +94,8 @@ export default function AddBookScreen ({navigation}){
         }}
         placeholder="Notes about the book..."
         />
-
-        <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Title *</Text>
         
-        <TouchableOpacity>
+        <TouchableOpacity onPress>
             </TouchableOpacity> 
 
         
