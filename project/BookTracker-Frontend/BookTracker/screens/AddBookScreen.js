@@ -57,7 +57,10 @@ export default function AddBookScreen ({navigation}){
         onChangeText={setTitle}
         style={{
             borderWidth: 1,
-            borderColor: "#"
+            borderColor: "#ccc", 
+            borderRadius: 8,
+            padding: 10,
+            marginBottom: 16,
         }}
         >
 
