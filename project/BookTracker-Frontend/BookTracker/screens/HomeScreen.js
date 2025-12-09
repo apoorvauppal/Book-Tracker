@@ -9,6 +9,7 @@ export default function HomeScreen({ navigation }) {
     try {
       const res = await fetch(`${BASE_URL}/api/books`);
       const data = await res.json();
+      const recent = data.sort((a,b), => )
       setBooks(data);
     } catch (err) {
       console.log("Failed to fetch books", err);
