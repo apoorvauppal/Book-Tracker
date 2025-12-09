@@ -13,6 +13,9 @@ export default function App(){
                 <Stack.Screen name="Home" component={HomeScreen} />
                 <Stack.Screen name="AddBook" component={AddBookScreen} />
                 <Stack.Screen name="BookDetails" component={BookDetaislScreen} />
+                <Stack.Screen name="Read" component={BookDetaislScreen} />
+                <Stack.Screen name="Wishlist" component={BookDetaislScreen} />
+
             </Stack.Navigator>
         </NavigationContainer>
     );
