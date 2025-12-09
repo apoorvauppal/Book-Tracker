@@ -18,17 +18,8 @@ export default function AddBookScreen ({navigation}){
     // }
 
     async function saveBook(){
-        const body = { title, author, status, rating: Number(rating), comment, coverImage: cover };
-
-        try {
-            await fetch('http://localhost:4000/api/books', {
-                method: 'POST', 
-                headers: {'Content-Type': 'application/json'},
-                body: JSON.stringify(body)
-            });
-            navigation.goBack();
-        } catch (err){
-            console.log('Failed to save book');
+        if (!title.trim()) {
+            Alert.alert("Missing Title")
         }
     }
 
