@@ -24,9 +24,10 @@ export default function BookDetailsScreen({ route, navigation }){
             />
 
             <Text style={{ fontSize: 24, fontWeight: "bold", marginTop: 12 }}>
-            {book.title}
+                {book.title}
             </Text>            
-        <Text className="text-gray-500">{book.author}</Text>
+            
+            <Text style={{ color: "#666" }}>{book.author}</Text>
 
 
             {book.status !== "read" && (
