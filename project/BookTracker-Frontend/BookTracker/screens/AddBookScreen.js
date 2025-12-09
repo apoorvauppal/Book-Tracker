@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { View, Text, TextInput, Button, Image, Alert, TouchableOpacity } from 'react-native';
-import {BASE_URL} from 
+import { BASE_URL } from '../../src/config';
 // import * as ImagePicker from 'expo-image-picker';
 
 export default function AddBookScreen ({navigation}){
