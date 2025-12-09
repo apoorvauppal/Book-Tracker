@@ -22,6 +22,18 @@ export default function AddBookScreen ({navigation}){
             Alert.alert("Missing Title", "Please enter a book title.");
             return;
         }
+
+        const newBook = {
+            title, 
+            author,
+            status,
+            rating: rating ? Number(rating) : undefined, 
+            comment,
+        };
+
+        try {
+            
+        }
     }
 
     return (
