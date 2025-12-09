@@ -9,6 +9,13 @@ const Tab = createBottomTabNavigator();
 export default function Tabs() {
     return (
         <Tab.Navigator screenOptions={{ headerShown: false }}>
+            <Tab.screen
+            name="Home"
+            component={HomeScreen}
+            
+            >
+
+            </Tab.screen>
 
         </Tab.Navigator>
     )
