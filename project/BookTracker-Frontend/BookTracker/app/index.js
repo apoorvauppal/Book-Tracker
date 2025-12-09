@@ -30,7 +30,7 @@ export default function Index() {
             renderItem={({item}) => (
                 <TouchableOpacity
                 className="flex-row items-center p-3 border-b"
-                onPress={() => navigation.navigate('BookDetails', {id: item._id})}
+                onPress={() => router.push('BookDetails', {id: item._id})}
                 >
                 <Image
                 source={{ uri: item.coverImage || 'https://via.placeholder.com/80'}}
