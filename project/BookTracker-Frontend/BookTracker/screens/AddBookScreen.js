@@ -36,7 +36,9 @@ export default function AddBookScreen ({navigation}){
                 method: "POST",
                 headers: { "Content-Type": "application/json"},
                 body: JSON.stringify(newBook),
-            })
+            });
+            if (!res.ok) throw new Error("Failed to save");
+            navigation.goBack();
         }
     }
 
