@@ -28,7 +28,7 @@ export default function HomeScreen({ navigation }) {
 
         <FlatList
           data={books}
-          keyExtractor={(item) => item._id.ToString}
+          keyExtractor={(item) => item._id.toString()}
           renderItem={({ item }) => (
             <TouchableOpacity
               className="flex-row items-center p-3 border-b"
