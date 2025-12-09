@@ -7,7 +7,7 @@ export default function BookDetaislScreen({ route, navigation }){
     const [book, setBook] = useState(null);
 
     async function loadBook() {
-const res = await fetch(`${BASE_URL}/api/books/${id}`);
+        const res = await fetch(`${BASE_URL}/api/books/${id}`);
         const data = await res.json();
         setBook(data);
     }
@@ -27,7 +27,7 @@ const res = await fetch(`${BASE_URL}/api/books/${id}`);
             <Text className="text-gray-500">{book.author}</Text>
 
             <Button title="Delete" color="red" onPress={async () => {
-                await fetch(`http://localhost:3000/api/books/${id}`, { method: 'DELETE'});
+await fetch(`${BASE_URL}/api/books/${id}`, { method: "DELETE" });
                 navigation.goBack();
             }}/>
         </View>
