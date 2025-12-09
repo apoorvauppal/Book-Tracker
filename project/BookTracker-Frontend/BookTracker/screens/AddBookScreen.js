@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { View, Text, TextInput, Button, Image, Alert } from 'react-native';
+import { View, Text, TextInput, Button, Image, Alert, TouchableOpacity } from 'react-native';
 // import * as ImagePicker from 'expo-image-picker';
 
 export default function AddBookScreen ({navigation}){
@@ -97,7 +97,8 @@ export default function AddBookScreen ({navigation}){
 
         <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Title *</Text>
         
-        
+        <TouchableOpacity>
+            </TouchableOpacity> 
 
         
         </View>
