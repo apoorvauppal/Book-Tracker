@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { BASE_URL } from "../src/config";
+import { useEffect } from 'react';
 
 export default function ReadScreen() {
     const [books, setBooks] = useState([]);
@@ -9,6 +10,12 @@ export default function ReadScreen() {
             const res = await fetch(`{BASE_URL}/api/books?status=read`);
             const data = await res.json();
             setBooks(data);
-        } catch (err)
+        } catch (err) {
+            console.log("Failed to fetch read books", err);
+        }
     }
+
+    useEffect(() => {
+        
+    })
 }
