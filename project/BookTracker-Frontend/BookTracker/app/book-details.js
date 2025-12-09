@@ -3,7 +3,7 @@ import { Text, View, Image, Button } from 'react-native';
 import { useLocalSearchParams, UseRouter } from 'expo-router';
 
 export default function BookDetails({ route, navigation }){
-    const { id } = route.params;
+    const { id } = useLocalSearchParams();
     const [book, setBook] = useState(null);
 
     async function loadBook() {
