@@ -98,7 +98,7 @@ export default function AddBookScreen ({navigation}){
         <TouchableOpacity 
         onPress={saveBook}
         style={{
-            backgroundColor: "gray",
+            backgroundColor: "black",
             padding:15,
             borderRadius: 10,
             alignItems: "center",
