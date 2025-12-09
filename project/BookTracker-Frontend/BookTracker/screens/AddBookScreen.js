@@ -119,7 +119,10 @@ export default function AddBookScreen ({navigation}){
             alignItems: "center"
         }}
         >
+        <Text>Take Cover Photo</Text>
         </TouchableOpacity>
+
+        {cover }
         
         <TouchableOpacity 
         onPress={saveBook}
