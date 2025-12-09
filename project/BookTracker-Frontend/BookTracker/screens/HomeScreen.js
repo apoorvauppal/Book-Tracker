@@ -59,10 +59,11 @@ export default function HomeScreen({ navigation }) {
         alignItems: "center",
         shadowColor: "#000",
         shadowOpacity: 0.3,
-        
+        shadowRadius: 6,
+        elevation: 5
       }}
       >
-
+<Text style={{ color: "white", fontSize: 32 }}>＋</Text>
       </TouchableOpacity>
     </View>
   );
