@@ -40,12 +40,12 @@ export default function AddBookScreen ({navigation}){
             if (!res.ok) throw new Error("Failed to save");
             navigation.goBack();
         } catch (err){
-            Alert
+            Alert.alert("Error", "Failed to save book");
         }
     }
 
     return (
-        <View className="flex-1 p-4 bg-white">
+    <View style={{ flex: 1, padding: 20, backgroundColor: "white" }}>
             <Text classname="font-bold text-lg">Add New Book</Text>
 
             <TextInput
