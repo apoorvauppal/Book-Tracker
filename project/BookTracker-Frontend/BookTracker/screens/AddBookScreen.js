@@ -68,7 +68,7 @@ export default function AddBookScreen ({navigation}){
         <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Author</Text>
         
         <TextInput
-        value={title}
+        value={author}
         onChangeText={setAuthor}
         style={{
             borderWidth: 1,
@@ -83,8 +83,8 @@ export default function AddBookScreen ({navigation}){
         <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Comment</Text>
         
         <TextInput
-        value={title}
-        onChangeText={setTitle}
+        value={comment}
+        onChangeText={setComment}
         style={{
             borderWidth: 1,
             borderColor: "#ccc", 
