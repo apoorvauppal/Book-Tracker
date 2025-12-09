@@ -33,4 +33,8 @@ export default function ReadScreen() {
         </FlatList>
     )
 
+    const styles = StyleSheet.create({
+        
+    })
+
 }
