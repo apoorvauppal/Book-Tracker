@@ -10,19 +10,19 @@ export default function Tabs() {
     return (
         <Tab.Navigator
         screenOptions={({ route }) => ({
-        headerShown: false,
-        tabBarShowLabel: false,
-        tabBarIcon: ({ color }) => {
-          let emoji = "❓";
+            headerShown: false,
+            tabBarShowLabel: false,
+            tabBarIcon: ({ color }) => {
+            let emoji = "❓";
 
-          if (route.name === "Home") emoji = "🏠";
-          if (route.name === "Read") emoji = "📘";
-          if (route.name === "Wishlist") emoji = "💛";
+            if (route.name === "Home") emoji = "🏠";
+            if (route.name === "Read") emoji = "📘";
+            if (route.name === "Wishlist") emoji = "💛";
 
-          return <Text style={{ fontSize: 24 }}>{emoji}</Text>;
-        },
-      })}
-    >
+            return <Text style={{ fontSize: 24 }}>{emoji}</Text>;
+            },
+        })}
+        >
             <Tab.Screen
             name="Home"
             component={HomeScreen}
