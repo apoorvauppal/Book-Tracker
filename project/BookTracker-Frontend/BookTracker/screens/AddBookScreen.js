@@ -125,9 +125,8 @@ export default function AddBookScreen ({navigation}){
         {cover && (
             <Image 
             source={{ uri: cover }}
-            style={{ width: }}
-            >
-            </Image>
+            style={{ width: 120, height: 180, borderRadius: 8, marginBottom: 16}}
+            />
         )}
         
         <TouchableOpacity 
