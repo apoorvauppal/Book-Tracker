@@ -6,7 +6,7 @@ const BookSchema = new mongoose.Schema({
     status: { type: String, enum: ['read', 'tbr'], default: 'tbr'},
     rating: { type: Number, min: 1, max: 5},
     comment: { type: String},
-    coverImage: cover || null,
+    coverImage: { type: String}
 }, { timestamps: true });
 
 module.exports = mongoose.model('Book', BookSchema);
