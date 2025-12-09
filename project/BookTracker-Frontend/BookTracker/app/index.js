@@ -17,9 +17,8 @@ export default function Index() {
     }
 
     useEffect(() => {
-        const unsubscribe = navigation.addListener('focus', loadBooks);
-        return unsubscribe;
-    }, [navigation]);
+        loadBooks();
+    }, []);
 
     return(
         <View className="flex-1 p-4 bg-white">
