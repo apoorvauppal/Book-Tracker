@@ -19,7 +19,10 @@ export default function AddBookScreen ({navigation}){
             return;
         }
 
-        const result = await ImagePicker.launchCameraAsync
+        const result = await ImagePicker.launchCameraAsync({
+            base64: true,
+            quality: 0.7,
+        })
     }
 
     async function saveBook(){
