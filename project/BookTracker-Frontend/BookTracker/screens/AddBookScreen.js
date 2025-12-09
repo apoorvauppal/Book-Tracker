@@ -124,7 +124,8 @@ export default function AddBookScreen ({navigation}){
 
         {cover && (
             <Image 
-            source={{}}
+            source={{ uri: cover }}
+            style={{ width: }}
             >
             </Image>
         )}
