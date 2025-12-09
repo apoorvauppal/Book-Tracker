@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { BASE_URL } from "../src/config";
 import { useEffect } from 'react';
-import { View } from 'react-native';
+import { View, Text, FlatList } from 'react-native';
 
 export default function ReadScreen() {
     const [books, setBooks] = useState([]);
@@ -28,6 +28,9 @@ export default function ReadScreen() {
         );
     }
 
+    return (
+        <FlatList>
+        </FlatList>
+    )
 
-    
 }
