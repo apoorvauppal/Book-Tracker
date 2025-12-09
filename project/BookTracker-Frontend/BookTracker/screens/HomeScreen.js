@@ -63,7 +63,7 @@ export default function HomeScreen({ navigation }) {
         elevation: 5
       }}
       >
-<Text style={{ color: "white", fontSize: 32 }}>＋</Text>
+      <Text style={{ color: "white", fontSize: 32 }}>＋</Text>
       </TouchableOpacity>
     </View>
   );
