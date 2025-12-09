@@ -2,6 +2,7 @@ const Book = require('../models/Book');
 
 exports.createBook = async (req, res) => {
     try{ 
+        console.log("C")
         const book = await Book.create(req.body);
         res.status(201).json(book);
     } catch (err) {
