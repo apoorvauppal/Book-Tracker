@@ -12,6 +12,6 @@ export default function BookDetaislScreen({ route, navigation }){
 
     useEffect(() => {loadBook(); }, []);
 
-    uf
+    if (!book) return <Text>Loading...</Text>
 
 }
