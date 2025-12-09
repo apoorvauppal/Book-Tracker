@@ -23,7 +23,6 @@ export default function HomeScreen({ navigation }) {
     <View className="flex-1 bg-white">
 
       <View className="flex-1 p-4">
-        <Button title="Add Book" onPress={() => navigation.navigate("AddBook")} />
 
         <FlatList
           data={books}
