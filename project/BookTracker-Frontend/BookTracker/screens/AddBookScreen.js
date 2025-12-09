@@ -49,22 +49,9 @@ export default function AddBookScreen ({navigation}){
         <Text style={{ fontSize: 28, fontWeight: "bold", marginBottom: 20 }}>
             Add New Book
         </Text>
-            <TextInput
-            placeholder="Title"
-            className="border p-2 mt-3"
-            onChangeText={setTitle}
-            />
+            
+        
 
-            <TextInput
-            placeholder="Author"
-            className="border p-2 mt-3"
-            onChangeText={setAuthor}
-            />
-
-            <Button title="Take Cover Photo" onPress={takePhoto}/>
-            {cover && <Image source={{ uri: cover}} style={{ width: 100, height: 150, marginTop: 10 }}/>}
-
-            <Button title="Save" onPress={saveBook}/>
         </View>
     ); 
 }
