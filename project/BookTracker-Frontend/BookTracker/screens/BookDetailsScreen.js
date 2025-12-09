@@ -27,8 +27,10 @@ export default function BookDetailsScreen({ route, navigation }){
             <Text className="text-gray-500">{book.author}</Text>
 
 
-            {book.status != "read" && (
-                <Button>
+            {book.status !== "read" && (
+                <Button
+                title="Mark as Read"
+                >
                 </Button>
             )}
 
