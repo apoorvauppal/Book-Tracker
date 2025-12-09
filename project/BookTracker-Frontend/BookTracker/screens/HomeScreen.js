@@ -32,7 +32,7 @@ export default function HomeScreen({ navigation }) {
           renderItem={({ item }) => (
             <TouchableOpacity
               className="flex-row items-center p-3 border-b"
-              onPress={() => navigation.navigate("BookDetails", { id: item._id })}
+              onPress={() => navigation.navigate("BookDetails", { id: item._id.toString() })}
             >
               <Image
                 source={{ uri: item.coverImage || "https://via.placeholder.com/80" }}
