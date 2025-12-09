@@ -1,5 +1,6 @@
-
+import { useState } from 'react';
 
 export default function BookDetaislScreen({ route, navigation }){
-    const { id }
+    const { id } = route.params;
+    const [book, setBook] = useState(null);
 }
