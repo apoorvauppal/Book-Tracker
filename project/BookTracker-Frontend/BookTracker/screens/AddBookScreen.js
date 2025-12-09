@@ -92,7 +92,7 @@ export default function AddBookScreen ({navigation}){
             padding: 10,
             marginBottom: 16,
         }}
-        placeholder="Book title"
+        placeholder="Comment"
         />
 
         
