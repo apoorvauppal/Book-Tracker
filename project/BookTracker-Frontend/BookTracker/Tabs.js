@@ -10,7 +10,7 @@ export default function Tabs() {
     return (
         <Tab.Navigator
         screenOptions={({ route }) => ({
-            headerShown: false,
+            headerShown: true,
             tabBarShowLabel: true,
             tabBarIcon: ({ color }) => {
             let emoji = "❓";
