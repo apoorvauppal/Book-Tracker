@@ -50,7 +50,7 @@ export default function AddBookScreen ({navigation}){
             Add New Book
         </Text>
             
-        
+      <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Title *</Text>
 
         </View>
     ); 
