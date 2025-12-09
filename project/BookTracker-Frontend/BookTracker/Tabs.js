@@ -8,8 +8,8 @@ const Tab = createBottomTabNavigator();
 
 export default function Tabs() {
     return (
-        <Tab.Navigator>
-            
+        <Tab.Navigator screenOptions={{ headerShown: false }}>
+
         </Tab.Navigator>
     )
 }
