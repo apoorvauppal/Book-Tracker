@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { BASE_URL } from "../src/config";
-import { useEffect } from 'react';
+import { useFocusEffect } from 'react';
 import { View, Text, FlatList, StyleSheet } from 'react-native';
 
 export default function ReadScreen() {
@@ -16,9 +16,11 @@ export default function ReadScreen() {
         }
     }
 
-    useEffect(() => {
-        loadReadBooks();
-    }, []);
+    useFocusEffect(
+        useCallback(() => {
+    loadBooks(); // runs every time the screen comes into focus
+  }, [])
+);
 
     if (books.length === 0){
         return (
