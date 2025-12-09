@@ -12,7 +12,7 @@ export default function Tabs() {
             <Tab.screen
             name="Home"
             component={HomeScreen}
-            
+            options={{ tabBarLabel: "Home" }}
             >
 
             </Tab.screen>
