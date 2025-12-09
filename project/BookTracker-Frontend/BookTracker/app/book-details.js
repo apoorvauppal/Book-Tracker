@@ -13,7 +13,9 @@ export default function BookDetails({ route, navigation }){
         setBook(data);
     }
 
-    useEffect(() => {loadBook(); }, []);
+    useEffect(() => {
+        loadBook(); 
+    }, []);
 
     if (!book) return <Text>Loading...</Text>
 
