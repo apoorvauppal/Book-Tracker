@@ -17,8 +17,9 @@ export default function BookDetaislScreen({ route, navigation }){
 
     return (
         <View className="flex-1 p-4 bg-white">
-            <Image>
-                </Image> 
+            <Image
+            source={{}}
+            >
 
         </View>
     )
