@@ -91,7 +91,7 @@ export default function AddBookScreen ({navigation}){
             padding: 10,
             marginBottom: 16,
         }}
-        placeholder="Notes about the book..."
+        placeholder="Notes about the book"
         placeholderTextColor="#888"
         />
         
