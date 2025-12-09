@@ -25,7 +25,7 @@ export default function AddBookScreen ({navigation}){
         });
 
         if(!result.canceled){
-            setCover(`data:image/jpeg;base64,$result.asser`)
+            setCover(`data:image/jpeg;base64,${result.assets[0].base64}`);
         }
     }
 
