@@ -1,6 +1,6 @@
 import { Button, View, FlatList, TouchableOpacity, Image, Text } from "react-native";
 import { useState, useEffect } from "react";
-import 
+import { BASE_URL } from "../src/config";
 
 export default function HomeScreen({ navigation }) {
   const [books, setBooks] = useState([]);
