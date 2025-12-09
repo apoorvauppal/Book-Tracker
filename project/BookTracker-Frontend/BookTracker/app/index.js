@@ -22,7 +22,7 @@ export default function Index() {
 
     return(
         <View className="flex-1 p-4 bg-white">
-            <Button title="Add Book" onPress={() => router.push('AddBook')} />
+            <Button title="Add Book" onPress={() => router.push('/add-book')} />
             
             <FlatList
             data={books}
