@@ -27,13 +27,8 @@ export default function BookDetaislScreen({ route, navigation }){
 
             <Button title="Delete" color="red" onPress={async () => {
                 await fetch(`http://localhost:4000/api/books/${id}`, { method: 'DELETE'});
-                
-            }}
-            
-            />
-
-
+                navigation.goBack();
+            }}/>
         </View>
-    )
-
+    );
 }
