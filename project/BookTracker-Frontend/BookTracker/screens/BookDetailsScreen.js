@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Text, View } from 'react-native';
+import { Text, View, Image } from 'react-native';
 
 export default function BookDetaislScreen({ route, navigation }){
     const { id } = route.params;
@@ -16,8 +16,10 @@ export default function BookDetaislScreen({ route, navigation }){
     if (!book) return <Text>Loading...</Text>
 
     return (
-        <View> 
-            
+        <View className="flex-1 p-4 bg-white">
+            <Image>
+                </Image> 
+
         </View>
     )
 
