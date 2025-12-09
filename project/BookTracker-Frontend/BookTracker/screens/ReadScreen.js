@@ -35,7 +35,9 @@ export default function ReadScreen() {
         contentContainerStyle={{ padding: 16 }}
         renderItem={({ item }) => (
             <View style={styles.card}>
-            <Text style=></Text>
+            <Text style={styles.title}>{item.title}</Text>
+            <Text style={styles.title}>{item.title}</Text>
+
             </View>
         )}
         >
