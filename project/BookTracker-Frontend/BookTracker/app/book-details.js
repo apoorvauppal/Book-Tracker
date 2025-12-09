@@ -31,7 +31,7 @@ export default function BookDetails({ route, navigation }){
 
             <Button title="Delete" color="red" onPress={ async () => {
                 await fetch(`http://localhost:4000/api/books/${id}`, { method: 'DELETE'});
-                navigation.goBack();
+                router.back();
             }}/>
         </View>
     );
