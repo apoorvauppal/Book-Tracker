@@ -7,7 +7,12 @@ export default function BookDetailsScreen({ route, navigation }){
     const [book, setBook] = useState(null);
 
     async function loadBook() {
-        const res = await fetch(`${BASE_URL}/api/books/${id}`);
+        // const res = await fetch(`${BASE_URL}/api/books/${id}`);
+        await fetch(`${BASE_URL}/api/books/${id}`, {
+            method: "PUT",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ status: "read" }),
+        });
         const data = await res.json();
         setBook(data);
     }
