@@ -95,7 +95,7 @@ export default function AddBookScreen ({navigation}){
         placeholder="Notes about the book..."
         />
         
-        <TouchableOpacity onPress>
+        <TouchableOpacity onPress={saveBook}>
             </TouchableOpacity> 
 
         
