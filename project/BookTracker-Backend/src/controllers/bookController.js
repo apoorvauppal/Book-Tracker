@@ -15,9 +15,10 @@ exports.getBooks = async (req, res) => {
     try { 
         const filter = {};
         if (req.query.status) filter.status = req.query.status;
-        const books = (await Book.find(filter)).sort({ updatedAt: -1});
+        const books = (await Book.find(filter)).sort({ createdAt: -1});
         res.json(books);
     } catch (err) {
+        console.error
         res.status(500).json({ error: 'Failed to fetch books'});
     }
 };
