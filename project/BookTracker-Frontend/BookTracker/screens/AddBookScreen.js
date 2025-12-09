@@ -12,9 +12,9 @@ export default function AddBookScreen ({navigation}){
     const [cover, setCover] = useState(null);
 
     async function takePhoto(){
-        const status = await ImagePicker.requestCameraPermissionsAsync();
+        const permission = await ImagePicker.requestCameraPermissionsAsync();
         
-        if(status !== 'granted'){
+        if(permission.status !== 'granted'){
             alert("Camera permission is required");
             return;
         }
