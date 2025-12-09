@@ -65,6 +65,21 @@ export default function AddBookScreen ({navigation}){
         placeholder="Book title"
         />
 
+        <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Title *</Text>
+        
+        <TextInput
+        value={title}
+        onChangeText={setTitle}
+        style={{
+            borderWidth: 1,
+            borderColor: "#ccc", 
+            borderRadius: 8,
+            padding: 10,
+            marginBottom: 16,
+        }}
+        placeholder="Book title"
+        />
+
         
         </View>
     ); 
