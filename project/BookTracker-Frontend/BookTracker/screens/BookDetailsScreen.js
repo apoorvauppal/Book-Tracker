@@ -19,8 +19,10 @@ export default function BookDetaislScreen({ route, navigation }){
         <View className="flex-1 p-4 bg-white">
             <Image
             source={{ uri: book.coverImage || 'https://via.placeholder.com/120'}}
-            
+            style={{ width: 120, height: 180}}
             />
+
+            <Text></Text>
 
         </View>
     )
