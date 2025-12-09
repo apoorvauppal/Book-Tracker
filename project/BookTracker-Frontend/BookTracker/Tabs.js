@@ -3,3 +3,13 @@ import HomeScreen from "./screens/HomeScreen";
 import ReadScreen from "./screens/ReadScreen";
 import WishlistScreen from "./screens/WishListScreen";
 import { Text } from 'react-native';
+
+const Tab = createBottomTabNavigator();
+
+export default function Tabs() {
+    return (
+        <Tab.Navigator>
+            
+        </Tab.Navigator>
+    )
+}
