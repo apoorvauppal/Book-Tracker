@@ -45,6 +45,11 @@ export default function HomeScreen({ navigation }) {
           )}
         />
       </View>
+      <TouchableOpacity
+      onPress={()}
+      >
+
+      </TouchableOpacity>
     </View>
   );
 }
