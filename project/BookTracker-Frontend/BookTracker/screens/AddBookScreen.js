@@ -60,6 +60,7 @@ export default function AddBookScreen ({navigation}){
             marginBottom: 16,
         }}
         placeholder="Book title"
+        placeholderTextColor="#888"
         />
 
         <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Author</Text>
