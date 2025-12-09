@@ -1,6 +1,6 @@
 import { useState, useCallback } from 'react';
 import { BASE_URL } from "../src/config";
-import { useFocusEffect } from 'react';
+import { useFocusEffect } from '@react-navigation/native';
 import { View, Text, FlatList, StyleSheet } from 'react-native';
 
 export default function ReadScreen() {
