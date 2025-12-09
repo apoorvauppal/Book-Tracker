@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { Text, View, Image, Button } from 'react-native';
 import { BASE_URL } from "../src/config";
 
-export default function BookDetaislScreen({ route, navigation }){
+export default function BookDetailsScreen({ route, navigation }){
     const { id } = route.params;
     const [book, setBook] = useState(null);
 
