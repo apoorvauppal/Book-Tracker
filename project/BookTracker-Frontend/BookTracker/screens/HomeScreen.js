@@ -49,7 +49,7 @@ export default function HomeScreen({ navigation }) {
       onPress={() => navigation.navigate("AddBook")}
       style={{
         position: "absolute",
-        bottom: 90,
+        bottom: 50,
         right: 20,
         backgroundColor: "#000",
         width: 60,
