@@ -6,6 +6,10 @@ export default function BookDetaislScreen({ route, navigation }){
 
     async function loadBook() {
         const res = await fetch(`http://localhost:4000/api/books/${id}`);
-        
+        const data = await res.json();
+        setBook(data);
     }
+
+
+    
 }
