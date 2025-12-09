@@ -17,13 +17,13 @@ export default function Tabs() {
 
             <Tab.screen
             name="Read"
-            component={HomeScreen}
-            options={{ tabBarLabel: "Home" }}
+            component={ReadScreen}
+            options={{ tabBarLabel: "Read" }}
             />
 
             <Tab.screen
             name="Home"
-            component={HomeScreen}
+            component={Wishlist}
             options={{ tabBarLabel: "Home" }}
             />
 
