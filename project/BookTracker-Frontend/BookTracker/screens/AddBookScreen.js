@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { View, Text, TextInput, Button, Image } from 'react-native';
+import { View, Text, TextInput, Button, Image, Alert } from 'react-native';
 // import * as ImagePicker from 'expo-image-picker';
 
 export default function AddBookScreen ({navigation}){
@@ -19,7 +19,8 @@ export default function AddBookScreen ({navigation}){
 
     async function saveBook(){
         if (!title.trim()) {
-            Alert.alert("Missing Title")
+            Alert.alert("Missing Title", "Please enter a book title.");
+            return;
         }
     }
 
