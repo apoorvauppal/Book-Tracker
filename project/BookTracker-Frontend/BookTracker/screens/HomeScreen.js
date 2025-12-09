@@ -9,7 +9,11 @@ export default function HomeScreen({ navigation }) {
     try {
       const res = await fetch(`${BASE_URL}/api/books`);
       const data = await res.json();
-      console.log("BOOKS RESPONSE")
+      console.log("BOOKS RESPONSE:", data);
+      if (!Array.isArray(data)) {
+      console.log("❌ /api/books is NOT returning an array");
+      return;
+    }
       const recent = data.sort((a,b) => new Date(b.createdAt) - new Date(a.createdAt)).slice(0,5);
       setBooks(recent);
     } catch (err) {
