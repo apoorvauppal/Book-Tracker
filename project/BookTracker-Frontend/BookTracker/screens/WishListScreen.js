@@ -21,4 +21,10 @@ export default function WishlistScreen({ navigation }) {
             loadWishlist();
         }, [])
     );
+
+    if ( books.length === 0) {
+        return ( 
+            <View></View>
+        )
+    }
 }
