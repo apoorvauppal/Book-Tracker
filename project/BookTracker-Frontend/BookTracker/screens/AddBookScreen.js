@@ -147,7 +147,11 @@ export default function AddBookScreen ({navigation}){
                 backgroundColor: status === "read" ? "#000" : "#eee",
                 alignItems: "center",
                 }}
-            ></TouchableOpacity>
+            >
+
+
+                
+            </TouchableOpacity>
 
         </View>
 
