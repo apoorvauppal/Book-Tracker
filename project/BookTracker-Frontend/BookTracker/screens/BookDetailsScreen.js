@@ -32,7 +32,7 @@ export default function BookDetailsScreen({ route, navigation }){
             }
 
             {book.rating && (
-                <Text style={{ marginTop: 12, fontSize: 18, fontWeight:}}></Text>
+                <Text style={{ marginTop: 12, fontSize: 18, fontWeight:"600"}}>⭐ {book.rating}/5</Text>
             )}
 
             {book.status !== "read" && (
