@@ -39,7 +39,6 @@ export default function AddBookScreen ({navigation}){
             title, 
             author,
             status,
-            rating: rating ? Number(rating) : undefined, 
             comment,
             coverImage: cover,
         };
