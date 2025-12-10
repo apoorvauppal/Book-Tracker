@@ -27,9 +27,10 @@ export default function BookDetailsScreen({ route, navigation }){
                 {book.title}
             </Text>            
 
+            {book.author &&
             <Text style={{ marginTop: 6, color: "#666", fontSize: 16 }}>by {book.author}</Text>
+            }
 
-            
 
             {book.status !== "read" && (
                 <Button
