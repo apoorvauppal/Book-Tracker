@@ -1,5 +1,5 @@
 import { View, Text } from 'react-native';
-import { useState } from 'react';
+import { useCallback, useState } from 'react';
 import { BASE_URL } from '../src/config';
 import { useFocusEffect } from '@react-navigation/native';
 
@@ -16,5 +16,7 @@ export default function WishlistScreen({ navigation }) {
         }
     }
 
-    useFocusEffect
+    useFocusEffect(
+        useCallback
+    )
 }
