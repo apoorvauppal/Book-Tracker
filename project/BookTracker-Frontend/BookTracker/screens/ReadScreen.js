@@ -5,6 +5,7 @@ import { View, Text, FlatList, StyleSheet } from 'react-native';
 
 export default function ReadScreen() {
     const [books, setBooks] = useState([]);
+    const navigation = useNavigation();
 
     async function loadReadBooks() {
         try {
