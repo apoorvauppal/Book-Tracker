@@ -116,7 +116,12 @@ export default function AddBookScreen ({navigation}){
 
         <TextInput 
         value={rating}
-        onChange
+        onChangeText={setRating}
+        keyboardType="number-pad"
+        maxLength={1}
+        style={{
+            
+        }}
         >
 
         </TextInput>
