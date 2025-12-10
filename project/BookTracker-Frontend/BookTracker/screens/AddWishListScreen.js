@@ -16,7 +16,11 @@ export default function AddWishlistScreen({ navigation }) {
             title, 
             author, 
             comment, 
-            status: 'wishlist'
+            status: 'wishlist',
+        };
+
+        try { 
+            const res = await fetch(`${}`)
         }
 
     }
