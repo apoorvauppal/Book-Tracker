@@ -20,7 +20,10 @@ export default function AddWishlistScreen({ navigation }) {
         };
 
         try { 
-            const res = await fetch(`${BASE_URL}/api/books`)
+            const res = await fetch(`${BASE_URL}/api/books`, {
+                method: "POST", 
+                headers: { "Content-Type"}
+            })
         }
 
     }
