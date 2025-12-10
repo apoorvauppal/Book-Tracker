@@ -54,7 +54,8 @@ export default function AddWishlistScreen({ navigation }) {
                 value={title}
                 onChangeText={setTitle}
                 placeholder="Book title"
-                style={{ borderWidth: 1, borderColor: "#ccc", borderRadius: 8, padding: 10, marginBottom: 16 }}
+                placeholderTextColor="#888"
+                style={{ borderWidth: 1, borderColor: "#ccc", borderRadius: 8, padding: 10, marginBottom: 20 }}
             />
 
             <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Author</Text>
