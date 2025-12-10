@@ -48,7 +48,7 @@ export default function AddWishlistScreen({ navigation }) {
             style={{ flex: 1, backgroundColor: "white" }}
             contentContainerStyle={{ padding: 20, paddingBottom: 40 }}
         >
-        <View style={{ flex: 1, padding: 20, backgroundColor: 'white' }}>
+        {/* <View style={{ flex: 1, padding: 20, backgroundColor: 'white' }}> */}
             <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Title *</Text>
             <TextInput
                 value={title}
@@ -79,7 +79,7 @@ export default function AddWishlistScreen({ navigation }) {
             >
                 <Text style={{ color: "white", fontSize: 18, fontWeight: "bold" }}>Save</Text>
             </TouchableOpacity>
-        </View>
+        {/* </View> */}
         </ScrollView>
     );
 }
