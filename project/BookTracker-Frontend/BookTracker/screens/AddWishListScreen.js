@@ -24,7 +24,9 @@ export default function AddWishlistScreen({ navigation }) {
                 method: "POST", 
                 headers: { "Content-Type": "application/json"},
                 body: JSON.stringify(newBook),
-            })
+            });
+
+            const data = await res.json();
         }
 
     }
