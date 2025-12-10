@@ -80,7 +80,7 @@ export default function AddWishlistScreen({ navigation }) {
 
             <TouchableOpacity
                 onPress={saveWishlistBook}
-                style={{ backgroundColor: "black", padding: 15, borderRadius: 10, alignItems: "center" }}
+                style={{ backgroundColor: "black", padding: 15, borderRadius: 10, alignItems: "center", marginTop: 10, }}
             >
                 <Text style={{ color: "white", fontSize: 18, fontWeight: "bold" }}>Save</Text>
             </TouchableOpacity>
