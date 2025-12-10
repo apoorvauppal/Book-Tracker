@@ -3,7 +3,7 @@ import { createNativeStackNavigator } from "@react-navigation/native-stack";
 import AddBookScreen from "./screens/AddBookScreen";
 import BookDetailsScreen from "./screens/BookDetailsScreen";
 import Tabs from "./Tabs";
-import AddWishlistScreen from "./screens/AddWishlistScreen";
+import AddWishlistScreen from "./screens/AddWishListScreen";
 
 const Stack = createNativeStackNavigator();
 
