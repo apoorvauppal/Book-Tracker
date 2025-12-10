@@ -30,10 +30,10 @@ export default function AddWishlistScreen({ navigation }) {
 
             if (!res.ok) {
                 console.log("Backend error:", data);
-                throw new Error(data.error || 
-
-                )
+                throw new Error(data.error || "Failed to save");
             }
+
+            navigation.goBack();
         }
 
     }
