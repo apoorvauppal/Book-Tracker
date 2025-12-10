@@ -110,8 +110,8 @@ export default function AddBookScreen ({navigation}){
         placeholderTextColor="#888"
         />
 
-        <Text>
-            
+        <Text style={{ fontWeight: "bold", marginBottom: 4}}>
+            Rating (1-5)
         </Text>
 
         <TouchableOpacity
