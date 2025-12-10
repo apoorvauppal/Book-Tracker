@@ -14,7 +14,7 @@ export default function App(){
                 <Stack.Screen name="Tabs" component={Tabs} />
                 <Stack.Screen name="BookDetails" component={BookDetailsScreen} />
                 <Stack.Screen name="AddBook" component={AddBookScreen} options={{ headerShown: true, title: "Add New Book",}} />
-                <Stack.Screen name="AddWishlist" component={AddWishlistScreen}></Stack.Screen>
+                <Stack.Screen name="AddWishlist" component={AddWishlistScreen options={{ title: "Add to Wishlist"}}}/>
             </Stack.Navigator>
         </NavigationContainer>
     );
