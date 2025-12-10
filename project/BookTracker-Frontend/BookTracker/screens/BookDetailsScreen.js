@@ -35,6 +35,10 @@ export default function BookDetailsScreen({ route, navigation }){
                 <Text style={{ marginTop: 12, fontSize: 18, fontWeight:"600"}}>⭐ {book.rating}/5</Text>
             )}
 
+            {book.comment && (
+                
+            )}
+
             {book.status !== "read" && (
                 <Button
                 title="Mark as Read"
