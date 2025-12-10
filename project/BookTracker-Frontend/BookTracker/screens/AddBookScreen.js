@@ -125,7 +125,7 @@ export default function AddBookScreen ({navigation}){
 
         <View style={{ flexDirection: "row", marginBottom: 16}}>
             <TouchableOpacity
-            onPress={( =>)}
+            onPress={() => setStatus("tbr")}
             >
 
             </TouchableOpacity>
