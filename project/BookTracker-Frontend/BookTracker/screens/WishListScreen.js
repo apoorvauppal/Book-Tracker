@@ -27,6 +27,61 @@ export default function WishlistScreen({ navigation }) {
             <View style={styles.center}>
                 <Text>No Wishlist books yet</Text>
             </View>
-        )
+        );
     }
+
+    return (
+        <View style={{ flex: 1 }}>
+            <FlatList
+                data={books}
+                keyExtractor={(item) => item._id.toString()}
+                contentContainerStyle={{ padding: 16 }}
+                renderItem={({ item }) => (
+                    <View style={styles.card}>
+                        <Text style={styles.title}>{item.title}</Text>
+                        {item.author && <Text style={styles.author}>{item.author}</Text>}
+                        {item.comment && <Text style={styles.comment}>{item.comment}</Text>}
+                    </View>
+                )}
+            />
+            <TouchableOpacity
+                onPress={() => navigation.navigate("AddWishlist")}
+                style={{
+                    position: "absolute",
+                    bottom: 30,
+                    right: 20,
+                    backgroundColor: "#000",
+                    width: 60,
+                    height: 60,
+                    borderRadius: 30,
+                    justifyContent: "center",
+                    alignItems: "center",
+                    shadowColor: "#000",
+                    shadowOpacity: 0.3,
+                    shadowRadius: 6,
+                    elevation: 5,
+                    zIndex: 99,
+                }}
+            >
+                <Text style={{ color: "white", fontSize: 32 }}>＋</Text>
+            </TouchableOpacity>
+        </View>
+    );
 }
+
+const styles = StyleSheet.create({
+    card: {
+        backgroundColor: "#fff",
+        borderRadius: 12,
+        padding: 16,
+        marginBottom: 12,
+        shadowColor: "#000",
+        shadowOpacity: 0.1,
+        shadowRadius: 6,
+        elevation: 3,
+    },
+    title: { fontSize: 18, fontWeight: "bold" },
+    author: { color: "#666", marginBottom: 4 },
+    comment: { marginTop: 6, color: "#444" },
+    center: { flex: 1, justifyContent: "center", alignItems: "center" },
+});
