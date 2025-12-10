@@ -150,7 +150,7 @@ export default function AddBookScreen ({navigation}){
         <Text>Take Cover Photo</Text>
         </TouchableOpacity>
 
-        <Text style={{ fontWight: "bold", marginBottom: 8}}>Status</Text>
+        <Text style={{ fontWeight: "bold", marginBottom: 8}}>Status</Text>
 
         <View style={{ flexDirection: "row", marginBottom: 16}}>
             <TouchableOpacity
