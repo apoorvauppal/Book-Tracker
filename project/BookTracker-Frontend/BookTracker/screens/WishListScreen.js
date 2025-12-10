@@ -1,7 +1,7 @@
 import { View, Text } from 'react-native';
 import { useState } from 'react';
 import { BASE_URL } from '../src/config';
-import { useFocusEffect } from @r;
+import { useFocusEffect } from '@react-navigation/native';
 
 export default function WishlistScreen({ navigation }) {
     const [books, setBooks] = useState([])
