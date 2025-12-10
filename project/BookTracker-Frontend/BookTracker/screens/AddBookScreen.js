@@ -135,7 +135,7 @@ export default function AddBookScreen ({navigation}){
                 alignItems: "center",
             }}
             >
-                <Text style={{}}></Text>
+                <Text style={{ color: status === "tbr" ? "white" : "black"}}></Text>
             </TouchableOpacity>
         </View>
 
