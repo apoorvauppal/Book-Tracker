@@ -131,7 +131,8 @@ export default function AddBookScreen ({navigation}){
                 padding:10,
                 borderRadius: 8,
                 marginRight: 8,
-                backgroundColor: status === "tbr" ? "#000"
+                backgroundColor: status === "tbr" ? "#000" : "#eee",
+                alignItems: "center",
             }}
             >
 
