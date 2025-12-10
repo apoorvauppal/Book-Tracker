@@ -116,6 +116,7 @@ export default function AddBookScreen ({navigation}){
 
         <TextInput 
         value={rating}
+        onChange
         >
 
         </TextInput>
