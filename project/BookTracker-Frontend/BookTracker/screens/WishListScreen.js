@@ -6,7 +6,7 @@ import { useFocusEffect, useNavigation } from '@react-navigation/native';
 
 export default function WishlistScreen({ navigation }) {
     const [books, setBooks] = useState([])
-    const navigation = useNavigation();
+    const nav = useNavigation();
 
     async function loadWishlist() {
         try {
