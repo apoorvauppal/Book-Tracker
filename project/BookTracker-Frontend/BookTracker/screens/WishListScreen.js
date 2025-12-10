@@ -17,6 +17,8 @@ export default function WishlistScreen({ navigation }) {
     }
 
     useFocusEffect(
-        useCallback
-    )
+        useCallback(() => {
+            loadWishlist();
+        }, [])
+    );
 }
