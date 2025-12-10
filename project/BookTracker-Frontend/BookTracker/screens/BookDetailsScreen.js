@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Text, View, Image, Button } from 'react-native';
+import { Text, View, Image, Button, ScrollView } from 'react-native';
 import { BASE_URL } from "../src/config";
 
 export default function BookDetailsScreen({ route, navigation }){
