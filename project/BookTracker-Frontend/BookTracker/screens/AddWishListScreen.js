@@ -11,5 +11,13 @@ export default function AddWishlistScreen({ navigation }) {
             Alert.alert("Missing Title", "Please enter a book title.");
             return;
         }
+
+        const newBook = { 
+            title, 
+            author, 
+            comment, 
+            status: 'wishlist'
+        }
+
     }
 }
