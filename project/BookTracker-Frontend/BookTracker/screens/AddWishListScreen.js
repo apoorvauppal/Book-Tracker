@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { Alert } from 'react-native';
 
 export default function AddWishlistScreen({ navigation }) {
     const [title, setTitle] = useState('');
@@ -7,7 +8,7 @@ export default function AddWishlistScreen({ navigation }) {
 
     async function saveWishlistBook() {
         if (!title.trim()) {
-            Alert.aler
+            Alert.alert("Missing Title")
         }
     }
 }
