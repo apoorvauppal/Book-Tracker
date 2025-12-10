@@ -1,12 +1,13 @@
 import { View, Text } from 'react-native';
 import { useState } from 'react';
+import { BASE_URL } from '../src/config';
 
 export default function WishlistScreen({ navigation }) {
     const [books, setBooks] = useState([])
 
     async function loadWishlist() {
         try {
-            const res = await fetch(`${BASE_URL}/api/books?status=wishlist`)
+            const res = await fetch(`${BASE_URL}/api/books?status=wishlist`);
         }
     }
 }
