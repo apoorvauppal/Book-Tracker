@@ -1,6 +1,7 @@
 import { View, Text } from 'react-native';
 import { useState } from 'react';
 import { BASE_URL } from '../src/config';
+import { useFocusEffect } from @r;
 
 export default function WishlistScreen({ navigation }) {
     const [books, setBooks] = useState([])
@@ -14,4 +15,6 @@ export default function WishlistScreen({ navigation }) {
             console.log("Failed to fetch wishlist books", err);
         }
     }
+
+    useFocusEffect
 }
