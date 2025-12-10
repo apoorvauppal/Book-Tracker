@@ -41,8 +41,6 @@ export default function AddWishlistScreen({ navigation }) {
 
     }
 
-    return (
-        <View></View>
-    )
+    
 
 }
