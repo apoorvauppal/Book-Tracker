@@ -49,14 +49,6 @@ export default function AddWishlistScreen({ navigation }) {
             contentContainerStyle={{ padding: 100, paddingHorizontal: 15, paddingBottom: 40 }}
         >
 
-            <Text style={{
-    fontSize: 28,
-    fontWeight: "bold",
-    marginBottom: 30
-}}>
-    Add to Wishlist
-</Text>
-
             <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Title *</Text>
             <TextInput
                 value={title}
