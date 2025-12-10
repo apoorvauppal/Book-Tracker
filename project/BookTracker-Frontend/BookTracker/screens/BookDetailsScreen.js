@@ -19,7 +19,7 @@ export default function BookDetailsScreen({ route, navigation }){
     return (
     <ScrollView style={{ flex: 1, backgroundColor: "white" }}>
 
-        <View style={{ flex: 1, padding: 16, backgroundColor: "white", a }}>
+        <View style={{ flex: 1, padding: 16, backgroundColor: "white", alignItems: "center" }}>
             <Image
             source={{ uri: book.coverImage || 'https://via.placeholder.com/120'}}
             style={{ width: 120, height: 180, borderRadius: 12, marginBottom: 20, resizeMode: "cover"}}
