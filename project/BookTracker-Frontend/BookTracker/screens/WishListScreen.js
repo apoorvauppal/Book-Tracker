@@ -40,13 +40,14 @@ export default function WishlistScreen({ navigation }) {
 
                         <TouchableOpacity
                             onPress={() => navigation.navigate("BookDetails", { id: item._id })} // ✅ navigate to details
-                        ></TouchableOpacity>
+                        ><
 
                     <View style={styles.card}>
                         <Text style={styles.title}>{item.title}</Text>
                         {item.author && <Text style={styles.author}>{item.author}</Text>}
                         {item.comment && <Text style={styles.comment}>{item.comment}</Text>}
                     </View>
+                    /TouchableOpacity>
                 )}
             />
             )}
