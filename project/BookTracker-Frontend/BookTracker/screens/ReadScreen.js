@@ -1,7 +1,7 @@
 import { useState, useCallback } from 'react';
 import { BASE_URL } from "../src/config";
 import { useFocusEffect, useNavigation } from '@react-navigation/native';
-import { View, Text, FlatList, StyleSheet } from 'react-native';
+import { View, Text, FlatList, StyleSheet, TouchableOpacity } from 'react-native';
 
 export default function ReadScreen() {
     const [books, setBooks] = useState([]);
@@ -38,8 +38,10 @@ export default function ReadScreen() {
         contentContainerStyle={{ padding: 16 }}
         renderItem={({ item }) => (
 
+            <TouchableOpacity>
+                
+            </TouchableOpacity>
 
-            
             <View style={styles.card}>
             <Text style={styles.title}>{item.title}</Text>
             <Text style={styles.author}>{item.author}</Text>
