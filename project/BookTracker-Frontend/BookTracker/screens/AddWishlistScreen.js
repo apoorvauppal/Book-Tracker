@@ -73,7 +73,7 @@ export default function AddWishlistScreen({ navigation }) {
                 onChangeText={setComment}
                 placeholder="Notes about the book"
                 placeholderTextColor="#888"
-                style={{ borderWidth: 1, borderColor: "#ccc", borderRadius: 8, padding: 10, marginBottom: 16 }}
+                style={{ borderWidth: 1, borderColor: "#ccc", borderRadius: 8, padding: 12, marginBottom: 20, minHeight: 80,  }}
             />
 
             <TouchableOpacity
