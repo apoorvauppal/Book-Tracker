@@ -43,6 +43,10 @@ export default function AddBookScreen ({navigation}){
             coverImage: cover,
         };
 
+        if(rating) {
+            newBook.rating = Number(rating);
+        }
+
         try {
             const res = await fetch(`${BASE_URL}/api/books`, {
                 method: "POST",
