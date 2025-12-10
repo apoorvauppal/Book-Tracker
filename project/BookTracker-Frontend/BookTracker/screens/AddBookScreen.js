@@ -121,9 +121,7 @@ export default function AddBookScreen ({navigation}){
         }}
         >
 
-        <Text style={{ flexDirection: "row", marginBottom: 16}}>
-
-        </Text>
+        <Text style={{ flexDirection: "row", marginBottom: 16}}></Text>
 
 
         <Text>Take Cover Photo</Text>
