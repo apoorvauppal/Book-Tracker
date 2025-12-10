@@ -149,8 +149,10 @@ export default function AddBookScreen ({navigation}){
                 }}
             >
 
+                <Text style={{ color: status === "read" ? "white" : "black" }}>
+                    Read
+                </Text>
 
-                
             </TouchableOpacity>
 
         </View>
