@@ -172,7 +172,6 @@ export default function AddBookScreen ({navigation}){
                 Read
             </Text>
 
-            </TouchableOpacity>
 
         </View>
 
