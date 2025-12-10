@@ -22,7 +22,8 @@ export default function AddWishlistScreen({ navigation }) {
         try { 
             const res = await fetch(`${BASE_URL}/api/books`, {
                 method: "POST", 
-                headers: { "Content-Type"}
+                headers: { "Content-Type": "application/json"},
+                body: JSON.stringify(newBook),
             })
         }
 
