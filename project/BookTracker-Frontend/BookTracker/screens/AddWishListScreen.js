@@ -41,6 +41,38 @@ export default function AddWishlistScreen({ navigation }) {
 
     }
 
-    
+    return (
+        <View style={{ flex: 1, padding: 20, backgroundColor: 'white' }}>
+            <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Title *</Text>
+            <TextInput
+                value={title}
+                onChangeText={setTitle}
+                placeholder="Book title"
+                style={{ borderWidth: 1, borderColor: "#ccc", borderRadius: 8, padding: 10, marginBottom: 16 }}
+            />
 
+            <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Author</Text>
+            <TextInput
+                value={author}
+                onChangeText={setAuthor}
+                placeholder="Author name"
+                style={{ borderWidth: 1, borderColor: "#ccc", borderRadius: 8, padding: 10, marginBottom: 16 }}
+            />
+
+            <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Comment</Text>
+            <TextInput
+                value={comment}
+                onChangeText={setComment}
+                placeholder="Notes about the book"
+                style={{ borderWidth: 1, borderColor: "#ccc", borderRadius: 8, padding: 10, marginBottom: 16 }}
+            />
+
+            <TouchableOpacity
+                onPress={saveWishlistBook}
+                style={{ backgroundColor: "black", padding: 15, borderRadius: 10, alignItems: "center" }}
+            >
+                <Text style={{ color: "white", fontSize: 18, fontWeight: "bold" }}>Save</Text>
+            </TouchableOpacity>
+        </View>
+    );
 }
