@@ -26,7 +26,7 @@ export default function WishlistScreen({ navigation }) {
 
     return (
         <View style={{ flex: 1 }}>
-            if ( books.length === 0) ? (
+            {books.length === 0 ? (
                 <View style={styles.center}>
                     <Text>No Wishlist books yet</Text>
                 </View>
@@ -43,6 +43,7 @@ export default function WishlistScreen({ navigation }) {
                     </View>
                 )}
             />
+            )}
             
             <TouchableOpacity
                 onPress={() => navigation.navigate("AddWishlist")}
