@@ -27,6 +27,10 @@ export default function AddWishlistScreen({ navigation }) {
             });
 
             const data = await res.json();
+
+            if (!res.ok) {
+                console.log("Backend error:", data);
+            }
         }
 
     }
