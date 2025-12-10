@@ -8,7 +8,8 @@ export default function AddWishlistScreen({ navigation }) {
 
     async function saveWishlistBook() {
         if (!title.trim()) {
-            Alert.alert("Missing Title")
+            Alert.alert("Missing Title", "Please enter a book title.");
+            return;
         }
     }
 }
