@@ -127,9 +127,8 @@ export default function AddBookScreen ({navigation}){
             marginBottom: 16,
         }}
         placeholder="1-5"
-        >
-
-        </TextInput>
+        placeholderTextColor="#888"
+        />
 
         <TouchableOpacity
         onPress={takePhoto}
