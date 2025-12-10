@@ -8,7 +8,10 @@ export default function WishlistScreen({ navigation }) {
     async function loadWishlist() {
         try {
             const res = await fetch(`${BASE_URL}/api/books?status=wishlist`);
-            
+            const data = await res.json();
+            setBooks(data);
+        } catch (err) {
+            console.log("Failed to fetch wishlist books", err);
         }
     }
 }
