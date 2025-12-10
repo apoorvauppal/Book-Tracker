@@ -23,7 +23,7 @@ export default function BookDetailsScreen({ route, navigation }){
             style={{ width: 120, height: 180, borderRadius: 12, marginBottom: 20, resizeMode: "cover"}}
             />
 
-            <Text style={{ fontSize: 28, fontWeight: "bold", marginTop: 12 }}>
+            <Text style={{ fontSize: 28, fontWeight: "bold", extAlign: "center" }}>
                 {book.title}
             </Text>            
 
