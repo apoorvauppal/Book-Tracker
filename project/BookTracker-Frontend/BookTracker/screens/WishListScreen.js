@@ -4,7 +4,7 @@ import { useCallback, useState } from 'react';
 import { BASE_URL } from '../src/config';
 import { useFocusEffect } from '@react-navigation/native';
 
-export default function WishlistScreen({ navigation }) {
+export default function WishListScreen({ navigation }) {
     const [books, setBooks] = useState([])
 
     async function loadWishlist() {
