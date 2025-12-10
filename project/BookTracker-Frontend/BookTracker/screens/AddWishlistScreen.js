@@ -76,7 +76,7 @@ export default function AddWishlistScreen({ navigation }) {
                 style={{ borderWidth: 1, borderColor: "#ccc", borderRadius: 8, padding: 12, marginBottom: 20, minHeight: 80, textAlignVertical: "top" }}
             />
 
-            <View style={{height}}></View>
+            <View style={{height:20}}/>
 
             <TouchableOpacity
                 onPress={saveWishlistBook}
