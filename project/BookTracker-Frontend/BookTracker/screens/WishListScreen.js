@@ -37,6 +37,11 @@ export default function WishlistScreen({ navigation }) {
                 keyExtractor={(item) => item._id.toString()}
                 contentContainerStyle={{ padding: 16 }}
                 renderItem={({ item }) => (
+
+                        <TouchableOpacity
+                            onPress={() => navigation.navigate("BookDetails", { id: item._id })} // ✅ navigate to details
+                        ></TouchableOpacity>
+
                     <View style={styles.card}>
                         <Text style={styles.title}>{item.title}</Text>
                         {item.author && <Text style={styles.author}>{item.author}</Text>}
