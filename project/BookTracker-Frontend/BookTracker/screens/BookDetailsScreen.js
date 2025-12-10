@@ -17,6 +17,8 @@ export default function BookDetailsScreen({ route, navigation }){
     if (!book) return <Text style={{ padding: 20}}>Loading...</Text>
 
     return (
+                <ScrollView style={{ flex: 1, backgroundColor: "white" }}>
+
         <View style={{ flex: 1, padding: 16, backgroundColor: "white" }}>
             <Image
             source={{ uri: book.coverImage || 'https://via.placeholder.com/120'}}
