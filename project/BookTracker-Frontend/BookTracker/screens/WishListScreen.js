@@ -26,11 +26,11 @@ export default function WishlistScreen({ navigation }) {
 
     return (
         <View style={{ flex: 1 }}>
-            if ( books.length === 0) {
+            if ( books.length === 0) ? (
                 <View style={styles.center}>
                     <Text>No Wishlist books yet</Text>
                 </View>
-    }
+            )
             <FlatList
                 data={books}
                 keyExtractor={(item) => item._id.toString()}
