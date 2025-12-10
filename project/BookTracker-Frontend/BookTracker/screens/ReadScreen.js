@@ -37,6 +37,9 @@ export default function ReadScreen() {
         keyExtractor={(item) => item._id.toString()}
         contentContainerStyle={{ padding: 16 }}
         renderItem={({ item }) => (
+
+
+            
             <View style={styles.card}>
             <Text style={styles.title}>{item.title}</Text>
             <Text style={styles.author}>{item.author}</Text>
