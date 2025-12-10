@@ -2,7 +2,7 @@ import { View, Text, TouchableOpacity, FlatList, StyleSheet
  } from 'react-native';
 import { useCallback, useState } from 'react';
 import { BASE_URL } from '../src/config';
-import { useFocusEffect } from '@react-navigation/native';
+import { useFocusEffect, use } from '@react-navigation/native';
 
 export default function WishlistScreen({ navigation }) {
     const [books, setBooks] = useState([])

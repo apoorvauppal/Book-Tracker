@@ -42,7 +42,6 @@ export default function ReadScreen() {
             onPress = {() => navigation.navigate("BookDetails", {id: item._id.toString()})}
             >
 
-
             <View style={styles.card}>
             <Text style={styles.title}>{item.title}</Text>
             <Text style={styles.author}>{item.author}</Text>
