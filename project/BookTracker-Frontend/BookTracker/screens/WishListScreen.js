@@ -6,7 +6,7 @@ export default function WishlistScreen({ navigation }) {
 
     async function loadWishlist() {
         try {
-            const res = await fetch(``)
+            const res = await fetch(`${BASE_URL}/api/books?status=wishlist`)
         }
     }
 }
