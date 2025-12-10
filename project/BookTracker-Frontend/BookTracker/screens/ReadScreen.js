@@ -39,7 +39,7 @@ export default function ReadScreen() {
         renderItem={({ item }) => (
 
             <TouchableOpacity
-            onPress = {() => navigation.navigate("BookDetails", {id: item.})}
+            onPress = {() => navigation.navigate("BookDetails", {id: item._id.toString()})}
             >
 
 
