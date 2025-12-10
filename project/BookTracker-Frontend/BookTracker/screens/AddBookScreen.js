@@ -120,6 +120,12 @@ export default function AddBookScreen ({navigation}){
             alignItems: "center"
         }}
         >
+
+        <Text style =>
+
+        </Text>
+
+
         <Text>Take Cover Photo</Text>
         </TouchableOpacity>
 
