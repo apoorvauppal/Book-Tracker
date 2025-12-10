@@ -42,7 +42,8 @@ export default function WishlistScreen({ navigation }) {
                         {item.comment && <Text style={styles.comment}>{item.comment}</Text>}
                     </View>
                 )}
-            /)
+            />
+            )
             <TouchableOpacity
                 onPress={() => navigation.navigate("AddWishlist")}
                 style={{
