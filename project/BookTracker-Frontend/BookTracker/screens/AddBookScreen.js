@@ -137,6 +137,18 @@ export default function AddBookScreen ({navigation}){
             >
                 <Text style={{ color: status === "tbr" ? "white" : "black"}}>To Be Read</Text>
             </TouchableOpacity>
+
+            <TouchableOpacity
+                onPress={() => setStatus("read")}
+                style={{
+                flex: 1,
+                padding: 10,
+                borderRadius: 8,
+                backgroundColor: status === "read" ? "#000" : "#eee",
+                alignItems: "center",
+                }}
+            ></TouchableOpacity>
+
         </View>
 
 
