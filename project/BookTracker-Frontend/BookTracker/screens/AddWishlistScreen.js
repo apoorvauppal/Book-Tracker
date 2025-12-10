@@ -46,7 +46,7 @@ export default function AddWishlistScreen({ navigation }) {
 
                 <ScrollView 
             style={{ flex: 1, backgroundColor: "white" }}
-            contentContainerStyle={{ padding: 80, paddingHorizontal: 20, paddingBottom: 40 }}
+            contentContainerStyle={{ padding: 100, paddingHorizontal: 20, paddingBottom: 40 }}
         >
             <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Title *</Text>
             <TextInput
