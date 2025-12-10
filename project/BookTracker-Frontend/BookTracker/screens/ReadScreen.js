@@ -38,7 +38,9 @@ export default function ReadScreen() {
         contentContainerStyle={{ padding: 16 }}
         renderItem={({ item }) => (
 
-            <TouchableOpacity>
+            <TouchableOpacity
+            onPress = {() => navigation.navigate("BookDetails", {id: item.})}
+            >
 
 
             <View style={styles.card}>
