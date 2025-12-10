@@ -80,5 +80,6 @@ export default function AddWishlistScreen({ navigation }) {
                 <Text style={{ color: "white", fontSize: 18, fontWeight: "bold" }}>Save</Text>
             </TouchableOpacity>
         </View>
+        </ScrollView>
     );
 }
