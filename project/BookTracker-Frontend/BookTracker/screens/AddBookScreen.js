@@ -130,6 +130,7 @@ export default function AddBookScreen ({navigation}){
         placeholderTextColor="#888"
         />
 
+
         <TouchableOpacity
         onPress={takePhoto}
         style={{
@@ -172,6 +173,7 @@ export default function AddBookScreen ({navigation}){
                 Read
             </Text>
 
+            </TouchableOpacity>
 
         </View>
 
