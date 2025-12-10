@@ -114,6 +114,12 @@ export default function AddBookScreen ({navigation}){
             Rating (1-5)
         </Text>
 
+        <TextInput 
+        value={rating}
+        >
+
+        </TextInput>
+
         <TouchableOpacity
         onPress={takePhoto}
         style={{
