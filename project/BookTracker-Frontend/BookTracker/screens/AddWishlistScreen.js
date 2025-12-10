@@ -72,6 +72,7 @@ export default function AddWishlistScreen({ navigation }) {
                 value={comment}
                 onChangeText={setComment}
                 placeholder="Notes about the book"
+                placeholderTextColor="#888"
                 style={{ borderWidth: 1, borderColor: "#ccc", borderRadius: 8, padding: 10, marginBottom: 16 }}
             />
 
