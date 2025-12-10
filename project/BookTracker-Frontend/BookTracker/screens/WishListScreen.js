@@ -30,7 +30,7 @@ export default function WishlistScreen({ navigation }) {
                 <View style={styles.center}>
                     <Text>No Wishlist books yet</Text>
                 </View>
-            ) : (
+            )
             <FlatList
                 data={books}
                 keyExtractor={(item) => item._id.toString()}
@@ -43,7 +43,7 @@ export default function WishlistScreen({ navigation }) {
                     </View>
                 )}
             />
-            )
+            
             <TouchableOpacity
                 onPress={() => navigation.navigate("AddWishlist")}
                 style={{
