@@ -1,9 +1,9 @@
 import { useState } from 'react';
-import { Alert } from 'react-native';
+import { Alert, Text, View, TouchableOpacity } from 'react-native';
 
 export default function AddWishlistScreen({ navigation }) {
     const [title, setTitle] = useState('');
-    const [author, setAuthot] = useState('');
+    const [author, setAuthor] = useState('');
     const [comment, setComment] = useState('');
 
     async function saveWishlistBook() {
