@@ -120,8 +120,13 @@ export default function AddBookScreen ({navigation}){
         keyboardType="number-pad"
         maxLength={1}
         style={{
-            
+            borderWidth: 1, 
+            borderColor: "#ccc", 
+            borderRadius: 8, 
+            padding: 10, 
+            marginBottom: 16,
         }}
+        placeholder="1-5"
         >
 
         </TextInput>
