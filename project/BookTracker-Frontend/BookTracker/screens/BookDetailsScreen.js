@@ -14,7 +14,7 @@ export default function BookDetailsScreen({ route, navigation }){
 
     useEffect(() => {loadBook(); }, []);
 
-    if (!book) return <Text>Loading...</Text>
+    if (!book) return <Text style={{ padding: 20}}>Loading...</Text>
 
     return (
         <View style={{ flex: 1, padding: 16, backgroundColor: "white" }}>
