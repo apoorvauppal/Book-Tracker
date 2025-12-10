@@ -38,7 +38,7 @@ export default function BookDetailsScreen({ route, navigation }){
             {book.comment && (
                 <Text style={{marginTop: 12, fontSize:16, xolor: "#444", paddingHorizontal: 10, 
                     textAlign: "center"
-                }}></Text>
+                }}>{book.comment}</Text>
             )}
 
             {book.status !== "read" && (
