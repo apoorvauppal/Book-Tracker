@@ -3,4 +3,10 @@ import { useState } from 'react';
 
 export default function WishlistScreen({ navigation }) {
     const [books, setBooks] = useState([])
+
+    async function loadWishlist() {
+        try {
+            const res = await fetch(``)
+        }
+    }
 }
