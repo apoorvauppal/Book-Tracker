@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Alert, Text, View, TouchableOpacity, TextInput } from 'react-native';
+import { Alert, Text, View, TouchableOpacity, TextInput, ScrollView } from 'react-native';
 import { BASE_URL } from '../src/config';
 
 export default function AddWishlistScreen({ navigation }) {
@@ -43,6 +43,11 @@ export default function AddWishlistScreen({ navigation }) {
     }
 
     return (
+
+                <ScrollView 
+            style={{ flex: 1, backgroundColor: "white" }}
+            contentContainerStyle={{ padding: 20, paddingBottom: 40 }}
+        >
         <View style={{ flex: 1, padding: 20, backgroundColor: 'white' }}>
             <Text style={{ fontWeight: "bold", marginBottom: 4 }}>Title *</Text>
             <TextInput
