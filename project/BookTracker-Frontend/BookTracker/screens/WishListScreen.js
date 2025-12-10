@@ -23,7 +23,12 @@ export default function WishlistScreen({ navigation }) {
         }, [])
     );
 
-
+        return ( 
+            <View style={styles.center}>
+                <Text>No Wishlist books yet</Text>
+            </View>
+        );
+    }
 
     return (
         <View style={{ flex: 1 }}>
