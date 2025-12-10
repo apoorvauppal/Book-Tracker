@@ -1,4 +1,5 @@
-import { View, Text, TouchableOpacity, FlatList, StyleSheet } from 'react-native';
+import { View, Text, TouchableOpacity, FlatList, StyleSheet
+ } from 'react-native';
 import { useCallback, useState } from 'react';
 import { BASE_URL } from '../src/config';
 import { useFocusEffect } from '@react-navigation/native';
