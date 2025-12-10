@@ -59,6 +59,6 @@ Record your app running on a **real phone** and upload it to **Google Drive**.
 
 | # | Description | Link |
 |---|--------------|------|
-| 1 | **Installable Android Build** | [Paste your EAS build link here](https://expo.dev/artifacts/eas/e7soFanrKsXj1wJA4exp6h.aab.) |
+| 1 | **Installable Android Build** | [Paste your EAS build link here](https://expo.dev/artifacts/eas/e7soFanrKsXj1wJA4exp6h.aab) |
 | 2 | **Backend URL** | [Paste your backend base URL here](https://final-project-apoorvauppal.onrender.com) |
 | 3 | **Demo Video (Google Drive)** | [Paste your video link here](https://drive.google.com/file/d/1iZ4tXu3cBTexYEi5QqfXIR8oaDqGZhCp/view?usp=sharing) |
