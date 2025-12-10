@@ -121,7 +121,7 @@ export default function AddBookScreen ({navigation}){
         }}
         >
 
-        <Text style =>
+        <Text style={{ flexDirection: "row", marginBottom: 16}}>
 
         </Text>
 
