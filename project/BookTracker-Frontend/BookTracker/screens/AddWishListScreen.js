@@ -35,8 +35,14 @@ export default function AddWishlistScreen({ navigation }) {
 
             navigation.goBack();
         } catch (err) {
-            
+            console.error(err);
+            Alert.alert("Error", err.message);
         }
 
     }
+
+    return (
+        <View></View>
+    )
+
 }
