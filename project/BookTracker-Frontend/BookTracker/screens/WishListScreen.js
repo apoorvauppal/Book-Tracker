@@ -23,11 +23,10 @@ export default function WishlistScreen({ navigation }) {
         }, [])
     );
 
-        return ( 
+    if ( books.length === 0) {
             <View style={styles.center}>
                 <Text>No Wishlist books yet</Text>
             </View>
-        );
     }
 
     return (
