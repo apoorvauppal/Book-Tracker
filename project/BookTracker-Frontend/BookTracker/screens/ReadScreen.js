@@ -39,8 +39,7 @@ export default function ReadScreen() {
         renderItem={({ item }) => (
 
             <TouchableOpacity>
-                
-            </TouchableOpacity>
+
 
             <View style={styles.card}>
             <Text style={styles.title}>{item.title}</Text>
@@ -54,6 +53,8 @@ export default function ReadScreen() {
                 <Text style={styles.comment}>{item.comment}</Text>
             )}
             </View>
+            </TouchableOpacity>
+
         )}
         />
     );
