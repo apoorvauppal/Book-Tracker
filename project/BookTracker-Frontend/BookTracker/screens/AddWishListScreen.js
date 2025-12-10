@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Alert, Text, View, TouchableOpacity } from 'react-native';
+import { Alert, Text, View, TouchableOpacity, TextInput } from 'react-native';
 import { BASE_URL } from '../src/config';
 
 export default function AddWishlistScreen({ navigation }) {
