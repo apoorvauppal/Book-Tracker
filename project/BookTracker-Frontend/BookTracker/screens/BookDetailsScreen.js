@@ -20,7 +20,7 @@ export default function BookDetailsScreen({ route, navigation }){
         <View style={{ flex: 1, padding: 16, backgroundColor: "white" }}>
             <Image
             source={{ uri: book.coverImage || 'https://via.placeholder.com/120'}}
-            style={{ width: 120, height: 180}}
+            style={{ width: 120, height: 180, borderRadius: 12, marginBottom: 20,}}
             />
 
             <Text style={{ fontSize: 24, fontWeight: "bold", marginTop: 12 }}>
