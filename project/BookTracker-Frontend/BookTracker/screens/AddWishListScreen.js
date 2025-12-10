@@ -34,6 +34,8 @@ export default function AddWishlistScreen({ navigation }) {
             }
 
             navigation.goBack();
+        } catch (err) {
+            
         }
 
     }
