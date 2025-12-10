@@ -24,7 +24,9 @@ export default function WishlistScreen({ navigation }) {
 
     if ( books.length === 0) {
         return ( 
-            <View></View>
+            <View style={styles.center}>
+                <Text>No Wishlist books yet</Text>
+            </View>
         )
     }
 }
